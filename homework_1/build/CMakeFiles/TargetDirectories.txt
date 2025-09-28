@@ -1,0 +1,3 @@
+/home/zgx/zgxPrograms/training26/homework_1/build/CMakeFiles/hello_world.dir
+/home/zgx/zgxPrograms/training26/homework_1/build/CMakeFiles/edit_cache.dir
+/home/zgx/zgxPrograms/training26/homework_1/build/CMakeFiles/rebuild_cache.dir
