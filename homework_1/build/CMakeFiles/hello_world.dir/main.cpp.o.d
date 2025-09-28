@@ -1,5 +1,5 @@
 CMakeFiles/hello_world.dir/main.cpp.o: \
- /home/mcsw/桌面/training26/homework_2/main.cpp \
+ /home/mcsw/桌面/training26/homework_1/main.cpp \
  /usr/include/stdc-predef.h /usr/include/opencv4/opencv2/opencv.hpp \
  /usr/include/opencv4/opencv2/opencv_modules.hpp \
  /usr/include/opencv4/opencv2/core.hpp \

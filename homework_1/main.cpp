@@ -2,7 +2,7 @@
 #include <iostream>
 int main() {
     cv::Mat image = cv::Mat::zeros(300, 600, CV_8UC3);
-    cv::putText(image, "Hello, FYT", cv::Point(50, 150),
+    cv::putText(image, "FYT ComeOn!!", cv::Point(50, 150),
     cv::FONT_HERSHEY_SIMPLEX, 2, cv::Scalar(255, 255, 255), 2);
     cv::imshow("homework_1", image);
     cv::waitKey(0);

@@ -1,4 +1,4 @@
-# Install script for directory: /home/mcsw/桌面/training26/homework_2
+# Install script for directory: /home/mcsw/桌面/training26/homework_1
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/mcsw/桌面/training26/homework_2/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/mcsw/桌面/training26/homework_1/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

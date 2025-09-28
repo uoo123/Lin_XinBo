@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/mcsw/桌面/training26/homework_2/main.cpp" "CMakeFiles/hello_world.dir/main.cpp.o" "gcc" "CMakeFiles/hello_world.dir/main.cpp.o.d"
+  "/home/mcsw/桌面/training26/homework_1/main.cpp" "CMakeFiles/hello_world.dir/main.cpp.o" "gcc" "CMakeFiles/hello_world.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links.
