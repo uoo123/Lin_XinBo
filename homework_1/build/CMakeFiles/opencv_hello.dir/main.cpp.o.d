@@ -1,5 +1,5 @@
 CMakeFiles/opencv_hello.dir/main.cpp.o: \
- /home/xsjhh/RM/homework_1/main.cpp /usr/include/stdc-predef.h \
+ /home/xsjhh/RM/training26/homework_1/main.cpp /usr/include/stdc-predef.h \
  /usr/include/opencv4/opencv2/opencv.hpp \
  /usr/include/opencv4/opencv2/opencv_modules.hpp \
  /usr/include/opencv4/opencv2/core.hpp \

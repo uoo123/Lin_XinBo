@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/xsjhh/RM/homework_1/main.cpp" "CMakeFiles/opencv_hello.dir/main.cpp.o" "gcc" "CMakeFiles/opencv_hello.dir/main.cpp.o.d"
+  "/home/xsjhh/RM/training26/homework_1/main.cpp" "CMakeFiles/opencv_hello.dir/main.cpp.o" "gcc" "CMakeFiles/opencv_hello.dir/main.cpp.o.d"
   )
 
 # Targets to which this target links.
