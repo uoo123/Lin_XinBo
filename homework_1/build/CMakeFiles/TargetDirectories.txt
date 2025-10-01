@@ -1,0 +1,3 @@
+/home/xhy/GIT/training26/homework_1/build/CMakeFiles/hello_world.dir
+/home/xhy/GIT/training26/homework_1/build/CMakeFiles/edit_cache.dir
+/home/xhy/GIT/training26/homework_1/build/CMakeFiles/rebuild_cache.dir
