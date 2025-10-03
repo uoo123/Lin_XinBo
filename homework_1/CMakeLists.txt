@@ -1,3 +1,4 @@
+ HEAD
 cmake_minimum_required(VERSION 3.10)
 project(HelloWorld)
 
@@ -17,3 +18,5 @@ add_executable(hello_world hello_world.cpp)
 # 链接OpenCV库（目标名称同步改为hello_world）
 target_link_libraries(hello_world ${OpenCV_LIBS})
     
+
+ origin/Liu_HongYuan
