@@ -1,3 +1,0 @@
-/home/zzy/adah/build/CMakeFiles/hello_world.dir
-/home/zzy/adah/build/CMakeFiles/edit_cache.dir
-/home/zzy/adah/build/CMakeFiles/rebuild_cache.dir
