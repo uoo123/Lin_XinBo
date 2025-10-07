@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/xsjhh/RM/training26/homework_1
+CMAKE_SOURCE_DIR = "/home/u/DK/homework_1'"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/xsjhh/RM/training26/homework_1/build
+CMAKE_BINARY_DIR = "/home/u/DK/homework_1'/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/xsjhh/RM/training26/homework_1/build/CMakeFiles /home/xsjhh/RM/training26/homework_1/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/u/DK/homework_1'/build/CMakeFiles" "/home/u/DK/homework_1'/build//CMakeFiles/progress.marks"
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/xsjhh/RM/training26/homework_1/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/home/u/DK/homework_1'/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
@@ -117,24 +117,24 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named opencv_hello
+# Target rules for targets named hello_world
 
 # Build rule for target.
-opencv_hello: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 opencv_hello
-.PHONY : opencv_hello
+hello_world: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 hello_world
+.PHONY : hello_world
 
 # fast build rule for target.
-opencv_hello/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/opencv_hello.dir/build.make CMakeFiles/opencv_hello.dir/build
-.PHONY : opencv_hello/fast
+hello_world/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hello_world.dir/build.make CMakeFiles/hello_world.dir/build
+.PHONY : hello_world/fast
 
 main.o: main.cpp.o
 .PHONY : main.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/opencv_hello.dir/build.make CMakeFiles/opencv_hello.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hello_world.dir/build.make CMakeFiles/hello_world.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -142,7 +142,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/opencv_hello.dir/build.make CMakeFiles/opencv_hello.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hello_world.dir/build.make CMakeFiles/hello_world.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -150,7 +150,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/opencv_hello.dir/build.make CMakeFiles/opencv_hello.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/hello_world.dir/build.make CMakeFiles/hello_world.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -161,7 +161,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... opencv_hello"
+	@echo "... hello_world"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
