@@ -1,0 +1,10 @@
+^D:\ZGXPROGRAM\TRAINING26\HOMEWORK_2\CMAKE\CMAKELISTS.TXT
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/ZGXProgram/training26/homework_2/cmake -BD:/ZGXProgram/training26/homework_2/build --check-stamp-file D:/ZGXProgram/training26/homework_2/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

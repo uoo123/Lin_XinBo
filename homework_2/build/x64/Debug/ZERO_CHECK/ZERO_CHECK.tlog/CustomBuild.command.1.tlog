@@ -1,0 +1,10 @@
+^D:\ZGXPROGRAM\TRAINING26\HOMEWORK_2\BUILD\CMAKEFILES\F6C85F3481D86F792858FA41C87168D6\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SD:/ZGXProgram/training26/homework_2/cmake -BD:/ZGXProgram/training26/homework_2/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/ZGXProgram/training26/homework_2/build/vector.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
