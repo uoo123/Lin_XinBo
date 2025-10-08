@@ -8,6 +8,8 @@ namespace custom
     public:
         Timer();
 
+        ~Timer();
+
         void reset();
 
         double elapsed();
