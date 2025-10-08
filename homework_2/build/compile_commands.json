@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/tan/FYT/training26/homework_2/build",
+  "command": "/usr/bin/c++  -I/home/tan/FYT/training26/homework_2/include -std=gnu++11 -o CMakeFiles/vector_test.dir/src/Timer.cpp.o -c /home/tan/FYT/training26/homework_2/src/Timer.cpp",
+  "file": "/home/tan/FYT/training26/homework_2/src/Timer.cpp"
+},
+{
+  "directory": "/home/tan/FYT/training26/homework_2/build",
+  "command": "/usr/bin/c++  -I/home/tan/FYT/training26/homework_2/include -std=gnu++11 -o CMakeFiles/vector_test.dir/main/main.cpp.o -c /home/tan/FYT/training26/homework_2/main/main.cpp",
+  "file": "/home/tan/FYT/training26/homework_2/main/main.cpp"
+}
+]
