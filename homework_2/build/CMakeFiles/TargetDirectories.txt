@@ -1,0 +1,3 @@
+/home/blueshdxh/Robomaster/training26/homework_2/build/CMakeFiles/homework_2.dir
+/home/blueshdxh/Robomaster/training26/homework_2/build/CMakeFiles/edit_cache.dir
+/home/blueshdxh/Robomaster/training26/homework_2/build/CMakeFiles/rebuild_cache.dir
