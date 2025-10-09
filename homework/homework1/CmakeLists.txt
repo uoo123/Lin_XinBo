@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
+project(Homework1)
+file(GLOB SOURCES"src/*.cpp")
+add_executeable(homework1_exe${SOURCES})
+

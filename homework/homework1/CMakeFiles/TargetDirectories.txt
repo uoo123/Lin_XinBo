@@ -1,0 +1,2 @@
+/home/we/training26/homework/homework1/CMakeFiles/edit_cache.dir
+/home/we/training26/homework/homework1/CMakeFiles/rebuild_cache.dir
