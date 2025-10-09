@@ -1,0 +1,3 @@
+/home/zhou/桌面/work/homework_2/build/CMakeFiles/vectortest.dir
+/home/zhou/桌面/work/homework_2/build/CMakeFiles/edit_cache.dir
+/home/zhou/桌面/work/homework_2/build/CMakeFiles/rebuild_cache.dir
