@@ -187,7 +187,7 @@ CMakeFiles/homework_2.dir/src/main.cpp.o: ../src/main.cpp \
   /usr/include/c++/11/bits/ostream.tcc \
   /usr/include/c++/11/istream \
   /usr/include/c++/11/bits/istream.tcc \
-  ../inc/imitate_vector.hpp
+  ../inc/imitateSTL.hpp
 
 CMakeFiles/homework_2.dir/src/tim.cpp.o: ../src/tim.cpp \
   /usr/include/stdc-predef.h \
@@ -429,8 +429,6 @@ CMakeFiles/homework_2.dir/src/tim.cpp.o: ../src/tim.cpp \
 
 /usr/include/c++/11/bits/std_abs.h:
 
-../inc/imitate_vector.hpp:
-
 /usr/include/alloca.h:
 
 /usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
@@ -666,6 +664,8 @@ CMakeFiles/homework_2.dir/src/tim.cpp.o: ../src/tim.cpp \
 /usr/include/c++/11/bits/stl_algobase.h:
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/c++locale.h:
+
+../inc/imitateSTL.hpp:
 
 /usr/include/c++/11/streambuf:
 

@@ -151,4 +151,4 @@ CMakeFiles/homework_2.dir/src/main.cpp.o: \
  /usr/include/c++/11/bits/basic_ios.tcc \
  /usr/include/c++/11/bits/ostream.tcc /usr/include/c++/11/istream \
  /usr/include/c++/11/bits/istream.tcc \
- /home/mcsw/桌面/training26/homework_2/./inc/imitate_vector.hpp
+ /home/mcsw/桌面/training26/homework_2/./inc/imitateSTL.hpp
