@@ -1,0 +1,33 @@
+[35m[1mConsolidate compiler generated dependencies of target Navigation[0m
+[35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClientmain.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:[m[K In constructor ‘[01m[KNavigateToPose::NavigateToPose(const string&, const BT::NodeConfiguration&)[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:9:92:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KBT::StatefulActionNode::StatefulActionNode()[m[K’
+    9 | NavigateToPose::NavigateToPose(const std::string& name, const BT::NodeConfiguration& config[01;31m[K)[m[K {
+      |                                                                                            [01;31m[K^[m[K
+In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/TreeAction.hpp:1[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/action_node.h:156:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KBT::StatefulActionNode::StatefulActionNode(const string&, const BT::NodeConfiguration&)[m[K’
+  156 |   [01;36m[KStatefulActionNode[m[K(const std::string& name, const NodeConfiguration& config) :
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/action_node.h:156:3:[m[K [01;36m[Knote: [m[K  candidate expects 2 arguments, 0 provided
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:9:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kname[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | NavigateToPose::NavigateToPose([01;35m[Kconst std::string& name[m[K, const BT::NodeConfiguration& config) {
+      |                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:9:86:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kconfig[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+    9 | NavigateToPose::NavigateToPose(const std::string& name, [01;35m[Kconst BT::NodeConfiguration& config[m[K) {
+      |                                                         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:[m[K In member function ‘[01m[Kvirtual BT::NodeStatus NavigateToPose::onRunning()[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:39:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+   39 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:104：CMakeFiles/Treemain.dir/src/TreesNode.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+[ 85%] [32m[1mLinking CXX executable Navigation[0m
+[ 85%] Built target Navigation
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

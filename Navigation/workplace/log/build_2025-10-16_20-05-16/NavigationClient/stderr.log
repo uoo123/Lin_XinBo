@@ -1,0 +1,6 @@
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o: in function `main':
+NavigationClient.cpp:(.text+0x1a06): multiple definition of `main'; CMakeFiles/Treemain.dir/src/Treemain.cpp.o:Treemain.cpp:(.text+0x0): first defined here
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:234：Treemain] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

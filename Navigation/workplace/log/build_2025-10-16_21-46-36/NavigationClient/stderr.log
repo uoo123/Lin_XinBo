@@ -1,0 +1,9 @@
+WARNING: Package name "NavigationClient" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClientmain.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClientmain.cpp:6:37:[m[K [01;31m[Kerror: [m[Kuse of ‘[01m[Kauto Create_Pose_Fun(const string&, double, double, double, double, double, double, double)[m[K’ before deduction of ‘[01m[Kauto[m[K’
+    6 |     auto goal_pose = [01;31m[KCreate_Pose_Fun("map",-0.2, 2.0, 0.0,0.0,0.0,0.0,1.0)[m[K;
+      |                      [01;31m[K~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/Navigation.dir/build.make:76：CMakeFiles/Navigation.dir/src/NavigationClientmain.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/Navigation.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

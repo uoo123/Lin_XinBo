@@ -1,0 +1,4 @@
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:[m[K In member function ‘[01m[Kvoid NavigationClient::Goal_Response_Callback(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:49:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfuture[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   49 |     void Goal_Response_Callback([01;35m[Kstd::shared_ptr<GoalHandleNavigateToPose> future[m[K) {
+      |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K

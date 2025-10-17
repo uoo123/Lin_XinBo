@@ -1,0 +1,15 @@
+[35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[ 42%] Built target Navigation
+[ 57%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable Treemain[0m
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/Treemain.cpp.o: warning: relocation against `_ZTV14WaitForSeconds' in read-only section `.text._ZN14WaitForSecondsC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKN2BT17NodeConfigurationE[_ZN14WaitForSecondsC5ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKN2BT17NodeConfigurationE]'
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/Treemain.cpp.o: in function `WaitForSeconds::WaitForSeconds(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, BT::NodeConfiguration const&)':
+Treemain.cpp:(.text._ZN14WaitForSecondsC2ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKN2BT17NodeConfigurationE[_ZN14WaitForSecondsC5ERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKN2BT17NodeConfigurationE]+0x42): undefined reference to `vtable for WaitForSeconds'
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/Treemain.cpp.o: in function `std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, BT::PortInfo, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, BT::PortInfo> > > BT::getProvidedPorts<WaitForSeconds>(std::enable_if<BT::has_static_method_providedPorts<WaitForSeconds, void>::value, void>::type*)':
+Treemain.cpp:(.text._ZN2BT16getProvidedPortsI14WaitForSecondsEESt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_8PortInfoESt4hashIS8_ESt8equal_toIS8_ESaISt4pairIKS8_S9_EEEPNSt9enable_ifIXsrNS_31has_static_method_providedPortsIT_vEE5valueEvE4typeE[_ZN2BT16getProvidedPortsI14WaitForSecondsEESt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_8PortInfoESt4hashIS8_ESt8equal_toIS8_ESaISt4pairIKS8_S9_EEEPNSt9enable_ifIXsrNS_31has_static_method_providedPortsIT_vEE5valueEvE4typeE]+0x2b): undefined reference to `WaitForSeconds::providedPorts[abi:cxx11]()'
+/usr/bin/ld: warning: creating DT_TEXTREL in a PIE
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:234：Treemain] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

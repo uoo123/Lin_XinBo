@@ -1,0 +1,9 @@
+WARNING: Package name "NavigationClient" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o: in function `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)':
+NavigationClient.cpp:(.text+0xb): multiple definition of `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)'; CMakeFiles/Treemain.dir/src/Treemain.cpp.o:Treemain.cpp:(.text+0x0): first defined here
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/TreesNode.cpp.o: in function `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)':
+TreesNode.cpp:(.text+0xb): multiple definition of `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)'; CMakeFiles/Treemain.dir/src/Treemain.cpp.o:Treemain.cpp:(.text+0x0): first defined here
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:234：Treemain] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/Treemain.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

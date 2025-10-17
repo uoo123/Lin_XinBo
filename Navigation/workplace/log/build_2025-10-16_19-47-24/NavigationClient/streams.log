@@ -1,0 +1,31 @@
+[0.007s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
+[0.044s] [ 16%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[0.044s] [ 33%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o[0m
+[0.045s] [ 50%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[0.049s] [ 66%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o[0m
+[0.051s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KTreeAction.hpp: 没有那个文件或目录
+[0.051s]     1 | #include [01;31m[K"TreeAction.hpp"[m[K
+[0.051s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[0.051s] compilation terminated.
+[0.052s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:104：CMakeFiles/Treemain.dir/src/TreesNode.cpp.o] 错误 1
+[0.052s] gmake[2]: *** 正在等待未完成的任务....
+[0.146s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:5:10:[m[K [01;31m[Kfatal error: [m[KTreeAction.hpp: 没有那个文件或目录
+[0.147s]     5 | #include [01;31m[K"TreeAction.hpp"[m[K
+[0.147s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[0.147s] compilation terminated.
+[0.148s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:76：CMakeFiles/Treemain.dir/src/Treemain.cpp.o] 错误 1
+[0.155s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:6:10:[m[K [01;31m[Kfatal error: [m[Kinclude/NavigationClient/Navigation.hpp: 没有那个文件或目录
+[0.155s]     6 | #include [01;31m[K"include/NavigationClient/Navigation.hpp"[m[K
+[0.155s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.155s] compilation terminated.
+[0.156s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:90：CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o] 错误 1
+[0.156s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+[0.156s] gmake[1]: *** 正在等待未完成的任务....
+[0.157s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:6:10:[m[K [01;31m[Kfatal error: [m[Kinclude/NavigationClient/Navigation.hpp: 没有那个文件或目录
+[0.157s]     6 | #include [01;31m[K"include/NavigationClient/Navigation.hpp"[m[K
+[0.157s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.157s] compilation terminated.
+[0.159s] gmake[2]: *** [CMakeFiles/Navigation.dir/build.make:76：CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o] 错误 1
+[0.159s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/Navigation.dir/all] 错误 2
+[0.159s] gmake: *** [Makefile:146：all] 错误 2
+[0.161s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32

@@ -1,0 +1,14 @@
+<root>
+    <TreeNodesModel>
+        <Action ID="NavigateToPose">
+            <input_port name="target_pose" type="geometry_msgs::msg::PoseStamped_&lt;std::allocator&lt;void&gt; &gt;">目标位置</input_port>
+            <output_port name="success" type="bool">导航是否成功</output_port>
+        </Action>
+        <Decorator ID="RetryNode">
+            <input_port name="num_attempts" type="int">Execute again a failing child up to N times. Use -1 to create an infinite loop.</input_port>
+        </Decorator>
+        <Action ID="WaitForSeconds">
+            <input_port name="seconds" type="double"/>
+        </Action>
+    </TreeNodesModel>
+</root>

@@ -1,0 +1,21 @@
+[0.006s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient -- -j32 -l32
+[0.055s] [35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[0.070s] [ 14%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o[0m
+[0.082s] [ 28%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o[0m
+[0.082s] [ 42%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[0.186s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/navigationClient/src/NavigationClient.cpp:6:10:[m[K [01;31m[Kfatal error: [m[KNavigation.hpp: 没有那个文件或目录
+[0.186s]     6 | #include [01;31m[K"Navigation.hpp"[m[K
+[0.186s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[0.186s] compilation terminated.
+[0.188s] gmake[2]: *** [CMakeFiles/Navigation.dir/build.make:90：CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o] 错误 1
+[0.188s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/Navigation.dir/all] 错误 2
+[0.188s] gmake[1]: *** 正在等待未完成的任务....
+[0.191s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/navigationClient/src/NavigationClient.cpp:6:10:[m[K [01;31m[Kfatal error: [m[KNavigation.hpp: 没有那个文件或目录
+[0.191s]     6 | #include [01;31m[K"Navigation.hpp"[m[K
+[0.191s]       |          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[0.191s] compilation terminated.
+[0.192s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:90：CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o] 错误 1
+[0.192s] gmake[2]: *** 正在等待未完成的任务....
+[1.999s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+[1.999s] gmake: *** [Makefile:146：all] 错误 2
+[2.001s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient -- -j32 -l32

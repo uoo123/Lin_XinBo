@@ -1,0 +1,27 @@
+[0.006s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
+[0.062s] [ 25%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[1.845s] [ 50%] [32m[1mLinking CXX executable Treemain[0m
+[1.986s] [100%] Built target Treemain
+[1.995s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
+[2.006s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient
+[2.017s] -- Install configuration: ""
+[2.017s] -- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/lib/NavigationClient/Treemain
+[2.019s] -- Set runtime path of "/home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/lib/NavigationClient/Treemain" to ""
+[2.019s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/BehaviorTrees
+[2.020s] -- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/BehaviorTrees/NavTree.xml
+[2.020s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/package_run_dependencies/NavigationClient
+[2.020s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/parent_prefix_path/NavigationClient
+[2.021s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/ament_prefix_path.sh
+[2.021s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/ament_prefix_path.dsv
+[2.021s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/path.sh
+[2.022s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/path.dsv
+[2.022s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.bash
+[2.022s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.sh
+[2.022s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.zsh
+[2.022s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.dsv
+[2.022s] -- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/package.dsv
+[2.023s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/packages/NavigationClient
+[2.023s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/cmake/NavigationClientConfig.cmake
+[2.024s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/cmake/NavigationClientConfig-version.cmake
+[2.026s] -- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/package.xml
+[2.027s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient

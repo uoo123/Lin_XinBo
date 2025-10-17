@@ -1,0 +1,51 @@
+[35m[1mConsolidate compiler generated dependencies of target Navigation[0m
+[35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClientmain.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:42:33:[m[K [01;31m[Kerror: [m[Kdefinition of implicitly-declared ‘[01m[Kvirtual NavigateToPose::~NavigateToPose()[m[K’
+   42 | NavigateToPose::~NavigateToPose([01;31m[K)[m[K {
+      |                                 [01;31m[K^[m[K
+In file included from [01m[K/usr/include/c++/11/bits/std_thread.h:44[m[K,
+                 from [01m[K/usr/include/c++/11/thread:43[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/action_node.h:18[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/TreeAction.hpp:1[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Ktypename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = NavigationClient; _Args = {std::shared_ptr<rclcpp::Node>&}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<NavigationClient, std::default_delete<NavigationClient> >][m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:19:51:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:962:30:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KNavigationClient::NavigationClient(std::shared_ptr<rclcpp::Node>&)[m[K’
+  962 |     { return unique_ptr<_Tp>([01;31m[Knew _Tp(std::forward<_Args>(__args)...)[m[K); }
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/TreeAction.hpp:6[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:1[m[K:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/Navigation.hpp:16:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KNavigationClient::NavigationClient(std::string)[m[K’
+   16 |     [01;36m[KNavigationClient[m[K(const std::string name) : Node(name) {
+      |     [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/Navigation.hpp:16:40:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kstd::shared_ptr<rclcpp::Node>[m[K’ to ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’}
+   16 |     NavigationClient([01;36m[Kconst std::string name[m[K) : Node(name) {
+      |                      [01;36m[K~~~~~~~~~~~~~~~~~~^~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/utils/safe_any.hpp:11[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/basic_types.h:14[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/tree_node.h:22[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/leaf_node.h:17[m[K,
+                 from [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/action_node.h:22[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/include/NavigationClient/TreeAction.hpp:1[m[K,
+                 from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:1[m[K:
+/opt/ros/humble/include/behaviortree_cpp_v3/utils/any.hpp: In instantiation of ‘[01m[Klinb::any::any(ValueType&&) [with ValueType = const std::atomic<bool>&; <template-parameter-1-2> = void][m[K’:
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/utils/safe_any.hpp:93:62:[m[K   required from ‘[01m[KBT::Any::Any(const T&, BT::Any::EnableNonIntegral<T>) [with T = std::atomic<bool>; BT::Any::EnableNonIntegral<T> = void*][m[K’
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/blackboard.h:107:11:[m[K   required from ‘[01m[Kvoid BT::Blackboard::set(const string&, const T&) [with T = std::atomic<bool>; std::string = std::__cxx11::basic_string<char>][m[K’
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/tree_node.h:319:26:[m[K   required from ‘[01m[KBT::Result BT::TreeNode::setOutput(const string&, const T&) [with T = std::atomic<bool>; BT::Result = nonstd::expected_lite::expected<void, std::__cxx11::basic_string<char> >; std::string = std::__cxx11::basic_string<char>][m[K’
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:83:14:[m[K   required from here
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/utils/any.hpp:76:89:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: T shall satisfy the CopyConstructible requirements.
+   76 |         static_assert(std::is_copy_constructible<typename std::decay<ValueType>::type>::[01;31m[Kvalue[m[K,
+      |                                                                                         [01;31m[K^~~~~[m[K
+[01m[K/opt/ros/humble/include/behaviortree_cpp_v3/utils/any.hpp:76:89:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::integral_constant<bool, false>::value[m[K’ evaluates to false
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:104：CMakeFiles/Treemain.dir/src/TreesNode.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+[ 85%] [32m[1mLinking CXX executable Navigation[0m
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+[ 85%] Built target Navigation
+gmake: *** [Makefile:146：all] 错误 2

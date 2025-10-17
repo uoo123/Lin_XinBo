@@ -1,0 +1,12 @@
+WARNING: Package name "NavigationClient" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:[m[K In member function ‘[01m[Kvoid NavigationClient::Goal_Response_Callback(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:38:75:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kfuture[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   38 |     void Goal_Response_Callback([01;35m[Kstd::shared_ptr<GoalHandleNavigateToPose> future[m[K) {
+      |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:61:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   61 | int main([01;35m[Kint argc[m[K,char** argv) {
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:61:26:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   61 | int main(int argc,[01;35m[Kchar** argv[m[K) {
+      |                   [01;35m[K~~~~~~~^~~~[m[K

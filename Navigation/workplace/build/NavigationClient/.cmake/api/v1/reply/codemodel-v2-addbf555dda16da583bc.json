@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-24655c5a192494a64bf2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "NavigationClient",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Navigation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Navigation-bd5e8e1bd78e2a036f07.json",
+					"name" : "Navigation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "NavigationClient_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NavigationClient_uninstall-1f0cdea7efc45847aa0e.json",
+					"name" : "NavigationClient_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Treemain::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Treemain-220d398ed5d6448d3689.json",
+					"name" : "Treemain",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-bfcf69e5562b9f4f9cad.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient",
+		"source" : "/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

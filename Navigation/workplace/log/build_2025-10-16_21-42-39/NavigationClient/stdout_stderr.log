@@ -1,0 +1,12 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:51:26:[m[K [01;35m[Kwarning: [m[K‘[01m[KBT::PortsList providedPorts()[m[K’ defined but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-function-Wunused-function]8;;[m[K]
+   51 |     static BT::PortsList [01;35m[KprovidedPorts[m[K()
+      |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[ 75%] [32m[1mLinking CXX executable Treemain[0m
+/usr/bin/ld: CMakeFiles/Treemain.dir/src/Treemain.cpp.o: in function `std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, BT::PortInfo, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, BT::PortInfo> > > BT::getProvidedPorts<WaitForSeconds>(std::enable_if<BT::has_static_method_providedPorts<WaitForSeconds, void>::value, void>::type*)':
+Treemain.cpp:(.text._ZN2BT16getProvidedPortsI14WaitForSecondsEESt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_8PortInfoESt4hashIS8_ESt8equal_toIS8_ESaISt4pairIKS8_S9_EEEPNSt9enable_ifIXsrNS_31has_static_method_providedPortsIT_vEE5valueEvE4typeE[_ZN2BT16getProvidedPortsI14WaitForSecondsEESt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS_8PortInfoESt4hashIS8_ESt8equal_toIS8_ESaISt4pairIKS8_S9_EEEPNSt9enable_ifIXsrNS_31has_static_method_providedPortsIT_vEE5valueEvE4typeE]+0x2b): undefined reference to `WaitForSeconds::providedPorts[abi:cxx11]()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:234：Treemain] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/Treemain.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

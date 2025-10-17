@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable Treemain[0m
+[100%] Built target Treemain
+-- Install configuration: ""
+-- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/lib/NavigationClient/Treemain
+-- Set runtime path of "/home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/lib/NavigationClient/Treemain" to ""
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/BehaviorTrees
+-- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/BehaviorTrees/NavTree.xml
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/package_run_dependencies/NavigationClient
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/parent_prefix_path/NavigationClient
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/ament_prefix_path.sh
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/path.sh
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/environment/path.dsv
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.bash
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.sh
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.zsh
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/local_setup.dsv
+-- Installing: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/package.dsv
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/ament_index/resource_index/packages/NavigationClient
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/cmake/NavigationClientConfig.cmake
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/cmake/NavigationClientConfig-version.cmake
+-- Up-to-date: /home/xsjhh/RM/training26/Navigation/workplace/install/NavigationClient/share/NavigationClient/package.xml

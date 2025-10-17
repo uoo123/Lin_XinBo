@@ -1,0 +1,99 @@
+[0.007s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target Treemain[0m
+[0.047s] [ 16%] [32mBuilding CXX object CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o[0m
+[0.054s] [ 33%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
+[0.054s] [ 50%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o[0m
+[0.054s] [ 66%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
+[0.163s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/NavigationClient.cpp:6:10:[m[K [01;31m[Kfatal error: [m[KNavigationClient/Navigation.hpp: 没有那个文件或目录
+[0.163s]     6 | #include [01;31m[K"NavigationClient/Navigation.hpp"[m[K
+[0.163s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.163s] compilation terminated.
+[0.164s] gmake[2]: *** [CMakeFiles/Navigation.dir/build.make:76：CMakeFiles/Navigation.dir/src/NavigationClient.cpp.o] 错误 1
+[0.164s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/Navigation.dir/all] 错误 2
+[0.165s] gmake[1]: *** 正在等待未完成的任务....
+[1.349s] In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:2[m[K:
+[1.349s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.349s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.349s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:385:41:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: [registerNode]: the registered class must have at least one of these two constructors:   (const std::string&, const NodeConfiguration&) or (const std::string&).
+[1.349s] Check also if the constructor is public!
+[1.349s]   385 |     static_assert([01;31m[Kdefault_constructable || param_constructable[m[K, "[registerNode]: the "
+[1.349s]       |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.349s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:385:41:[m[K [01;36m[Knote: [m[K‘[01m[K(((bool)default_constructable) || ((bool)param_constructable))[m[K’ evaluates to false
+[1.349s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KCreateBuilder<NavigateToPose>()[m[K’
+[1.349s]   418 |     registerBuilder(CreateManifest<T>(ID), [01;31m[KCreateBuilder<T>()[m[K);
+[1.349s]       |                                            [01;31m[K~~~~~~~~~~~~~~~~^~[m[K
+[1.349s] In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:2[m[K:
+[1.349s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*)[m[K’
+[1.349s]    43 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<has_default_constructor<T>::value &&
+[1.349s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.349s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.350s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*) [with T = NavigateToPose][m[K’:
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.350s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.350s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.350s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<((! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value) && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*)[m[K’
+[1.350s]    59 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<!has_default_constructor<T>::value &&
+[1.350s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.350s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<((! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value) && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*) [with T = NavigateToPose][m[K’:
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.350s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.350s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.350s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && (! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value))>::type*)[m[K’
+[1.350s]    69 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<has_default_constructor<T>::value &&
+[1.350s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.350s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && (! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value))>::type*) [with T = NavigateToPose][m[K’:
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.350s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/TreesNode.cpp:50:43:[m[K   required from here
+[1.350s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.406s] In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:3[m[K:
+[1.406s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.406s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.406s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:385:41:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: [registerNode]: the registered class must have at least one of these two constructors:   (const std::string&, const NodeConfiguration&) or (const std::string&).
+[1.406s] Check also if the constructor is public!
+[1.407s]   385 |     static_assert([01;31m[Kdefault_constructable || param_constructable[m[K, "[registerNode]: the "
+[1.407s]       |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:385:41:[m[K [01;36m[Knote: [m[K‘[01m[K(((bool)default_constructable) || ((bool)param_constructable))[m[K’ evaluates to false
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KCreateBuilder<NavigateToPose>()[m[K’
+[1.407s]   418 |     registerBuilder(CreateManifest<T>(ID), [01;31m[KCreateBuilder<T>()[m[K);
+[1.407s]       |                                            [01;31m[K~~~~~~~~~~~~~~~~^~[m[K
+[1.407s] In file included from [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:3[m[K:
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*)[m[K’
+[1.407s]    43 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<has_default_constructor<T>::value &&
+[1.407s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.407s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*) [with T = NavigateToPose][m[K’:
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.407s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:43:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.407s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.407s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<((! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value) && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*)[m[K’
+[1.407s]    59 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<!has_default_constructor<T>::value &&
+[1.407s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.407s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<((! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value) && std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value)>::type*) [with T = NavigateToPose][m[K’:
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.407s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:59:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.407s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In instantiation of ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’:
+[1.407s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && (! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value))>::type*)[m[K’
+[1.407s]    69 | [01;36m[KCreateBuilder[m[K(typename std::enable_if<has_default_constructor<T>::value &&
+[1.407s]       | [01;36m[K^~~~~~~~~~~~~[m[K
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[1.407s] /opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h: In substitution of ‘[01m[Ktemplate<class T> BT::NodeBuilder BT::CreateBuilder(typename std::enable_if<(std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&>::value && (! std::is_constructible<T, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const BT::NodeConfiguration&>::value))>::type*) [with T = NavigateToPose][m[K’:
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:418:60:[m[K   required from ‘[01m[Kvoid BT::BehaviorTreeFactory::registerNodeType(const string&) [with T = NavigateToPose; std::string = std::__cxx11::basic_string<char>][m[K’
+[1.407s] [01m[K/home/xsjhh/RM/training26/Navigation/workplace/src/NavigationClient/src/Treemain.cpp:26:45:[m[K   required from here
+[1.407s] [01m[K/opt/ros/humble/include/behaviortree_cpp_v3/bt_factory.h:69:1:[m[K [01;31m[Kerror: [m[Kno type named ‘[01m[Ktype[m[K’ in ‘[01m[Kstruct std::enable_if<false, void>[m[K’
+[1.643s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:104：CMakeFiles/Treemain.dir/src/TreesNode.cpp.o] 错误 1
+[1.643s] gmake[2]: *** 正在等待未完成的任务....
+[1.744s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:76：CMakeFiles/Treemain.dir/src/Treemain.cpp.o] 错误 1
+[1.915s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/Treemain.dir/all] 错误 2
+[1.915s] gmake: *** [Makefile:146：all] 错误 2
+[1.917s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32

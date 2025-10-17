@@ -1,0 +1,11 @@
+[0.006s] Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
+[0.045s] [ 25%] [32m[1mLinking CXX executable Treemain[0m
+[0.058s] /usr/bin/ld: CMakeFiles/Treemain.dir/src/NavigationClient.cpp.o: in function `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)':
+[0.058s] NavigationClient.cpp:(.text+0xb): multiple definition of `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)'; CMakeFiles/Treemain.dir/src/Treemain.cpp.o:Treemain.cpp:(.text+0x0): first defined here
+[0.061s] /usr/bin/ld: CMakeFiles/Treemain.dir/src/TreesNode.cpp.o: in function `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)':
+[0.062s] TreesNode.cpp:(.text+0xb): multiple definition of `Create_Pose(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, double, double, double, double, double, double, double)'; CMakeFiles/Treemain.dir/src/Treemain.cpp.o:Treemain.cpp:(.text+0x0): first defined here
+[0.166s] collect2: error: ld returned 1 exit status
+[0.167s] gmake[2]: *** [CMakeFiles/Treemain.dir/build.make:234：Treemain] 错误 1
+[0.167s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/Treemain.dir/all] 错误 2
+[0.167s] gmake: *** [Makefile:146：all] 错误 2
+[0.169s] Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/NavigationClient -- -j32 -l32
