@@ -1,0 +1,25 @@
+[100%] Built target solver
+-- Install configuration: ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver
+-- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver" to ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/armor_tracker.hpp
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/motion_model.hpp
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/ekf.hpp
+-- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/package_run_dependencies/armor_solver
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/parent_prefix_path/armor_solver
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.bash
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.zsh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/packages/armor_solver
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig-version.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.xml

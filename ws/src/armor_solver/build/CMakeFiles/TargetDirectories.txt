@@ -1,0 +1,9 @@
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/uninstall.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/armor_solver_uninstall.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/test.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/edit_cache.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/rebuild_cache.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/list_install_components.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/install.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/install/local.dir
+/home/dududu/Desktop/project/ws/src/armor_solver/build/CMakeFiles/install/strip.dir

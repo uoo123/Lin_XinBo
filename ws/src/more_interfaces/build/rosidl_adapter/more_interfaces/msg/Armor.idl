@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from more_interfaces/msg/Armor.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "more_interfaces/msg/Point2f.idl"
+
+module more_interfaces {
+  module msg {
+    struct Armor {
+      string number;
+
+      string type;
+
+      float distance_to_image_center;
+
+      geometry_msgs::msg::Pose pose;
+
+      sequence<more_interfaces::msg::Point2f> corners;
+    };
+  };
+};

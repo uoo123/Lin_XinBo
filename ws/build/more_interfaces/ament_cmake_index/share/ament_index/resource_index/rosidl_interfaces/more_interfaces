@@ -1,0 +1,10 @@
+msg/Armor.idl
+msg/Armor.msg
+msg/Armors.idl
+msg/Armors.msg
+msg/Point2d.idl
+msg/Point2d.msg
+msg/Point2f.idl
+msg/Point2f.msg
+msg/Target.idl
+msg/Target.msg

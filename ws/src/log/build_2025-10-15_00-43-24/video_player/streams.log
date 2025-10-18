@@ -1,0 +1,64 @@
+[0.125s] Invoking command in '/home/dududu/Desktop/project/ws/src/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project/ws/src/video_player -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project/ws/src/install/video_player
+[0.159s] -- The C compiler identification is GNU 11.4.0
+[0.194s] -- The CXX compiler identification is GNU 11.4.0
+[0.199s] -- Detecting C compiler ABI info
+[0.246s] -- Detecting C compiler ABI info - done
+[0.249s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.250s] -- Detecting C compile features
+[0.250s] -- Detecting C compile features - done
+[0.252s] -- Detecting CXX compiler ABI info
+[0.306s] -- Detecting CXX compiler ABI info - done
+[0.310s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.310s] -- Detecting CXX compile features
+[0.310s] -- Detecting CXX compile features - done
+[0.312s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.401s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.458s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.486s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.489s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.494s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.501s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.511s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.538s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.540s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.603s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.622s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.650s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.655s] -- Looking for pthread.h
+[0.705s] -- Looking for pthread.h - found
+[0.705s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.756s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.757s] -- Found Threads: TRUE  
+[0.786s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.802s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.807s] -- Found OpenCV: /usr/local (found version "4.9.0") 
+[0.844s] -- Configuring done
+[0.851s] -- Generating done
+[0.853s] -- Build files have been written to: /home/dududu/Desktop/project/ws/src/build/video_player
+[0.860s] Invoked command in '/home/dududu/Desktop/project/ws/src/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project/ws/src/video_player -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project/ws/src/install/video_player
+[0.861s] Invoking command in '/home/dududu/Desktop/project/ws/src/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project/ws/src/build/video_player -- -j32 -l32
+[0.897s] [ 50%] [32mBuilding CXX object CMakeFiles/pub.dir/src/pub.cpp.o[0m
+[4.634s] [100%] [32m[1mLinking CXX executable pub[0m
+[4.717s] /usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.409
+[4.979s] [100%] Built target pub
+[4.988s] Invoked command in '/home/dududu/Desktop/project/ws/src/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project/ws/src/build/video_player -- -j32 -l32
+[4.989s] Invoking command in '/home/dududu/Desktop/project/ws/src/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project/ws/src/build/video_player
+[4.995s] -- Install configuration: ""
+[4.995s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/lib/video_player/pub
+[4.996s] -- Set runtime path of "/home/dududu/Desktop/project/ws/src/install/video_player/lib/video_player/pub" to ""
+[4.996s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/package_run_dependencies/video_player
+[4.996s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/parent_prefix_path/video_player
+[4.996s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/ament_prefix_path.sh
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/ament_prefix_path.dsv
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/path.sh
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/path.dsv
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.bash
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.sh
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.zsh
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.dsv
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/package.dsv
+[4.997s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/packages/video_player
+[4.998s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/cmake/video_playerConfig.cmake
+[4.998s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/cmake/video_playerConfig-version.cmake
+[4.998s] -- Installing: /home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/package.xml
+[4.999s] Invoked command in '/home/dududu/Desktop/project/ws/src/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project/ws/src/build/video_player

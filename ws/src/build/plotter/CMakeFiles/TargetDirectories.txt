@@ -1,0 +1,10 @@
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/uninstall.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/plotter_uninstall.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/plotter.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/test.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/edit_cache.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/rebuild_cache.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/list_install_components.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/install.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/install/local.dir
+/home/dududu/Desktop/project/ws/src/build/plotter/CMakeFiles/install/strip.dir

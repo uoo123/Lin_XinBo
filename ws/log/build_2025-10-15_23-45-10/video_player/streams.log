@@ -1,0 +1,26 @@
+[0.134s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/video_player -- -j32 -l32
+[0.153s] [ 50%] [32mBuilding CXX object CMakeFiles/pub.dir/src/pub.cpp.o[0m
+[3.251s] [100%] [32m[1mLinking CXX executable pub[0m
+[3.315s] /usr/bin/ld: warning: libopencv_core.so.4.5d, needed by /opt/ros/humble/lib/libcv_bridge.so, may conflict with libopencv_core.so.409
+[3.511s] [100%] Built target pub
+[3.513s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/video_player -- -j32 -l32
+[3.515s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/video_player
+[3.516s] -- Install configuration: ""
+[3.516s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/lib/video_player/pub
+[3.518s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/video_player/lib/video_player/pub" to ""
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/package_run_dependencies/video_player
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/parent_prefix_path/video_player
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/ament_prefix_path.sh
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/ament_prefix_path.dsv
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/path.sh
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/path.dsv
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.bash
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.sh
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.zsh
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.dsv
+[3.518s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.dsv
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/packages/video_player
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/cmake/video_playerConfig.cmake
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/cmake/video_playerConfig-version.cmake
+[3.518s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.xml
+[3.519s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/video_player

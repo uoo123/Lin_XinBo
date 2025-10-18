@@ -1,0 +1,10 @@
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/uninstall.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/video_player_uninstall.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/pub.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/test.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/edit_cache.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/rebuild_cache.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/list_install_components.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/install.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/install/local.dir
+/home/dududu/Desktop/project/ws/src/video_player/build/CMakeFiles/install/strip.dir

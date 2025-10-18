@@ -1,0 +1,20 @@
+[100%] Built target plotter
+-- Install configuration: ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/lib/plotter/plotter
+-- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/plotter/lib/plotter/plotter" to ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/ament_index/resource_index/package_run_dependencies/plotter
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/ament_index/resource_index/parent_prefix_path/plotter
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/environment/ament_prefix_path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/environment/ament_prefix_path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/environment/path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/environment/path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/local_setup.bash
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/local_setup.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/local_setup.zsh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/local_setup.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/ament_index/resource_index/packages/plotter
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/cmake/plotterConfig.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/cmake/plotterConfig-version.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.xml

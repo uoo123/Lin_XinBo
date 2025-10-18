@@ -1,0 +1,9 @@
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/uninstall.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/armor_detecor_uninstall.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/test.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/edit_cache.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/rebuild_cache.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/list_install_components.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/install.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/install/local.dir
+/home/dududu/Desktop/project/ws/src/armor_detecor/build/CMakeFiles/install/strip.dir

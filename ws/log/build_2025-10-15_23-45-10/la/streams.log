@@ -1,0 +1,19 @@
+[0.299s] Invoking command in '/home/dududu/Desktop/project_simple/ws/src/la': PYTHONPATH=/home/dududu/Desktop/project_simple/ws/build/la/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/la build --build-base /home/dududu/Desktop/project_simple/ws/build/la/build install --record /home/dududu/Desktop/project_simple/ws/build/la/install.log --single-version-externally-managed install_data
+[0.413s] running egg_info
+[0.413s] writing ../../build/la/la.egg-info/PKG-INFO
+[0.413s] writing dependency_links to ../../build/la/la.egg-info/dependency_links.txt
+[0.413s] writing entry points to ../../build/la/la.egg-info/entry_points.txt
+[0.413s] writing requirements to ../../build/la/la.egg-info/requires.txt
+[0.413s] writing top-level names to ../../build/la/la.egg-info/top_level.txt
+[0.414s] reading manifest file '../../build/la/la.egg-info/SOURCES.txt'
+[0.414s] adding license file 'LICENSE'
+[0.414s] writing manifest file '../../build/la/la.egg-info/SOURCES.txt'
+[0.414s] running build
+[0.414s] running install
+[0.415s] running install_data
+[0.415s] running install_egg_info
+[0.416s] removing '/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages/la-0.0.0-py3.10.egg-info' (and everything under it)
+[0.416s] Copying ../../build/la/la.egg-info to /home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages/la-0.0.0-py3.10.egg-info
+[0.416s] running install_scripts
+[0.428s] writing list of installed files to '/home/dududu/Desktop/project_simple/ws/build/la/install.log'
+[0.441s] Invoked command in '/home/dududu/Desktop/project_simple/ws/src/la' returned '0': PYTHONPATH=/home/dududu/Desktop/project_simple/ws/build/la/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/la build --build-base /home/dududu/Desktop/project_simple/ws/build/la/build install --record /home/dududu/Desktop/project_simple/ws/build/la/install.log --single-version-externally-managed install_data

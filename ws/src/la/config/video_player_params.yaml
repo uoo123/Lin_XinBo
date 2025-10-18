@@ -1,0 +1,4 @@
+video_player:
+  ros__parameters:
+    video_path: "/home/dududu/Downloads/IMG_3395.mp4/IMG_3395.mp4"
+    

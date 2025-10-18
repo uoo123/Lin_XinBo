@@ -1,0 +1,3 @@
+video_player:
+  ros__parameters:
+    video_path: "/home/dududu/Downloads/test2.mp4"

@@ -1,0 +1,18 @@
+running egg_info
+writing ../../build/la/la.egg-info/PKG-INFO
+writing dependency_links to ../../build/la/la.egg-info/dependency_links.txt
+writing entry points to ../../build/la/la.egg-info/entry_points.txt
+writing requirements to ../../build/la/la.egg-info/requires.txt
+writing top-level names to ../../build/la/la.egg-info/top_level.txt
+reading manifest file '../../build/la/la.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/la/la.egg-info/SOURCES.txt'
+running build
+running install
+running install_data
+copying config/video_player_params.yaml -> /home/dududu/Desktop/project_simple/ws/install/la/share/la/config
+running install_egg_info
+removing '/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages/la-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/la/la.egg-info to /home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages/la-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/dududu/Desktop/project_simple/ws/build/la/install.log'

@@ -1,0 +1,17 @@
+/home/dududu/Desktop/project/ws/src/install/plotter/lib/plotter/plotter
+/home/dududu/Desktop/project/ws/src/install/plotter/share/ament_index/resource_index/package_run_dependencies/plotter
+/home/dududu/Desktop/project/ws/src/install/plotter/share/ament_index/resource_index/parent_prefix_path/plotter
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/environment/ament_prefix_path.sh
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/environment/ament_prefix_path.dsv
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/environment/path.sh
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/environment/path.dsv
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/local_setup.bash
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/local_setup.sh
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/local_setup.zsh
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/local_setup.dsv
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/package.dsv
+/home/dududu/Desktop/project/ws/src/install/plotter/share/ament_index/resource_index/packages/plotter
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/cmake/ament_cmake_export_dependencies-extras.cmake
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/cmake/plotterConfig.cmake
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/cmake/plotterConfig-version.cmake
+/home/dududu/Desktop/project/ws/src/install/plotter/share/plotter/package.xml

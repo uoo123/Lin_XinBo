@@ -1,0 +1,24 @@
+armor_solver:
+  ros__parameters:
+    # TF2 目标坐标系
+    target_frame: "odom"
+
+    # Tracker 参数
+    tracker.max_match_distance: 0.8
+    tracker.max_match_yaw_diff: 0.5
+    tracker.tracking_thres: 0.0
+    tracker.lost_time_thres: 1.0
+
+    # EKF 过程噪声参数
+    ekf.sigma2_q_x: 0.05
+    ekf.sigma2_q_y: 0.05
+    ekf.sigma2_q_z: 0.05
+    ekf.sigma2_q_yaw: 1.0
+    ekf.sigma2_q_r: 80.0
+    ekf.sigma2_q_d_zc: 80.0
+
+    # EKF 测量噪声参数
+    ekf.r_x: 4e-4
+    ekf.r_y: 4e-4
+    ekf.r_z: 9e-4
+    ekf.r_yaw: 5e-3

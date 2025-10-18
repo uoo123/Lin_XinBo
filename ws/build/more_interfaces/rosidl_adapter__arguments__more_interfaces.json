@@ -1,0 +1,10 @@
+{
+  "package_name": "more_interfaces",
+  "non_idl_tuples": [
+    "/home/dududu/Desktop/project_simple/ws/src/more_interfaces:msg/Armors.msg",
+    "/home/dududu/Desktop/project_simple/ws/src/more_interfaces:msg/Armor.msg",
+    "/home/dududu/Desktop/project_simple/ws/src/more_interfaces:msg/Target.msg",
+    "/home/dududu/Desktop/project_simple/ws/src/more_interfaces:msg/Point2f.msg",
+    "/home/dududu/Desktop/project_simple/ws/src/more_interfaces:msg/Point2d.msg"
+  ]
+}

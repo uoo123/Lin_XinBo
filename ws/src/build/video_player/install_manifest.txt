@@ -1,0 +1,16 @@
+/home/dududu/Desktop/project/ws/src/install/video_player/lib/video_player/pub
+/home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/package_run_dependencies/video_player
+/home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/parent_prefix_path/video_player
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/ament_prefix_path.sh
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/ament_prefix_path.dsv
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/path.sh
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/environment/path.dsv
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.bash
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.sh
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.zsh
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/local_setup.dsv
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/package.dsv
+/home/dududu/Desktop/project/ws/src/install/video_player/share/ament_index/resource_index/packages/video_player
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/cmake/video_playerConfig.cmake
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/cmake/video_playerConfig-version.cmake
+/home/dududu/Desktop/project/ws/src/install/video_player/share/video_player/package.xml

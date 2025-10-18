@@ -1,0 +1,31 @@
+[0.009s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_solver -- -j32 -l32
+[0.029s] [ 33%] [32mBuilding CXX object CMakeFiles/solver.dir/src/solver.cpp.o[0m
+[8.285s] [ 66%] [32m[1mLinking CXX executable solver[0m
+[9.087s] [100%] Built target solver
+[9.091s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_solver -- -j32 -l32
+[9.092s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_solver
+[9.093s] -- Install configuration: ""
+[9.093s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver
+[9.102s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver" to ""
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/armor_tracker.hpp
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/motion_model.hpp
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/include/armor_solver/ekf.hpp
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/armor_solver/solver
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/package_run_dependencies/armor_solver
+[9.102s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/parent_prefix_path/armor_solver
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.sh
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/ament_prefix_path.dsv
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/path.sh
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/environment/path.dsv
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.bash
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.sh
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.zsh
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/local_setup.dsv
+[9.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.dsv
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/ament_index/resource_index/packages/armor_solver
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig.cmake
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/cmake/armor_solverConfig-version.cmake
+[9.103s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.xml
+[9.104s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_solver

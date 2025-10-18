@@ -1,0 +1,465 @@
+[0.050s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.050s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x78885fdf7af0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78885fdf75e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78885fdf75e0>>)
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.128s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.128s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/dududu/Desktop/project_simple/ws'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extensions ['ignore', 'ignore_ament_install']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extension 'ignore'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extension 'ignore_ament_install'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extensions ['colcon_pkg']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extension 'colcon_pkg'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extensions ['colcon_meta']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extension 'colcon_meta'
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extensions ['ros']
+[0.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_detector) by extension 'ros'
+[0.136s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armor_detector' with type 'ros.ament_cmake' and name 'armor_detector'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extension 'ignore_ament_install'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extensions ['colcon_pkg']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extension 'colcon_pkg'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extensions ['colcon_meta']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extension 'colcon_meta'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extensions ['ros']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/armor_solver) by extension 'ros'
+[0.137s] DEBUG:colcon.colcon_core.package_identification:Package 'src/armor_solver' with type 'ros.ament_cmake' and name 'armor_solver'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/la) by extension 'ros'
+[0.138s] DEBUG:colcon.colcon_core.package_identification:Package 'src/la' with type 'ros.ament_python' and name 'la'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/more_interfaces) by extension 'ros'
+[0.139s] DEBUG:colcon.colcon_core.package_identification:Package 'src/more_interfaces' with type 'ros.ament_cmake' and name 'more_interfaces'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extensions ['colcon_meta']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extension 'colcon_meta'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extensions ['ros']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/plotter) by extension 'ros'
+[0.139s] DEBUG:colcon.colcon_core.package_identification:Package 'src/plotter' with type 'ros.ament_cmake' and name 'plotter'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extensions ['ignore', 'ignore_ament_install']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extension 'ignore'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extension 'ignore_ament_install'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extensions ['colcon_pkg']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extension 'colcon_pkg'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extensions ['colcon_meta']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extension 'colcon_meta'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extensions ['ros']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/video_player) by extension 'ros'
+[0.140s] DEBUG:colcon.colcon_core.package_identification:Package 'src/video_player' with type 'ros.ament_cmake' and name 'video_player'
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.140s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.151s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/dududu/Desktop/project_simple/ws/install
+[0.152s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 277 installed packages in /opt/ros/humble
+[0.157s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_target' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_clean_cache' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_clean_first' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'cmake_force_configure' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'ament_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'catkin_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'la' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.176s] DEBUG:colcon.colcon_core.verb:Building package 'la' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/la', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/la', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/la', 'symlink_install': False, 'test_result_base': None}
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'more_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.176s] DEBUG:colcon.colcon_core.verb:Building package 'more_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/more_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/more_interfaces', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/more_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_target' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_clean_cache' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_clean_first' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'cmake_force_configure' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'ament_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'catkin_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'video_player' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.176s] DEBUG:colcon.colcon_core.verb:Building package 'video_player' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/video_player', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/video_player', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/video_player', 'symlink_install': False, 'test_result_base': None}
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_target' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_clean_cache' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_clean_first' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'cmake_force_configure' from command line to 'False'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'ament_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'catkin_cmake_args' from command line to 'None'
+[0.176s] Level 5:colcon.colcon_core.verb:set package 'armor_detector' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.176s] DEBUG:colcon.colcon_core.verb:Building package 'armor_detector' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/armor_detector', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/armor_detector', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/armor_detector', 'symlink_install': False, 'test_result_base': None}
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_target' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_clean_first' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'cmake_force_configure' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'ament_cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'armor_solver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.177s] DEBUG:colcon.colcon_core.verb:Building package 'armor_solver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/armor_solver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/armor_solver', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/armor_solver', 'symlink_install': False, 'test_result_base': None}
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_target' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_clean_cache' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_clean_first' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'cmake_force_configure' from command line to 'False'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'ament_cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'catkin_cmake_args' from command line to 'None'
+[0.177s] Level 5:colcon.colcon_core.verb:set package 'plotter' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.177s] DEBUG:colcon.colcon_core.verb:Building package 'plotter' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/dududu/Desktop/project_simple/ws/build/plotter', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/dududu/Desktop/project_simple/ws/install/plotter', 'merge_install': False, 'path': '/home/dududu/Desktop/project_simple/ws/src/plotter', 'symlink_install': False, 'test_result_base': None}
+[0.177s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.178s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.178s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/more_interfaces' with build type 'ament_cmake'
+[0.178s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dududu/Desktop/project_simple/ws/src/more_interfaces'
+[0.179s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.179s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.179s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.181s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/la' with build type 'ament_python'
+[0.181s] Level 1:colcon.colcon_core.shell:create_environment_hook('la', 'ament_prefix_path')
+[0.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/ament_prefix_path.ps1'
+[0.182s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/ament_prefix_path.dsv'
+[0.182s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/ament_prefix_path.sh'
+[0.182s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.182s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.184s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/video_player' with build type 'ament_cmake'
+[0.184s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dududu/Desktop/project_simple/ws/src/video_player'
+[0.184s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.184s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/more_interfaces -- -j32 -l32
+[0.308s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'la' doesn't explicitly install a marker in the package index (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[0.308s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/dududu/Desktop/project_simple/ws/src/la'
+[0.309s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.309s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.315s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/video_player -- -j32 -l32
+[0.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/video_player -- -j32 -l32
+[0.340s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/video_player
+[0.342s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/more_interfaces -- -j32 -l32
+[0.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/more_interfaces
+[0.344s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(video_player)
+[0.344s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/video_player' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/video_player
+[0.346s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player' for CMake module files
+[0.347s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player' for CMake config files
+[0.349s] Level 1:colcon.colcon_core.shell:create_environment_hook('video_player', 'cmake_prefix_path')
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.ps1'
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.dsv'
+[0.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.sh'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/bin'
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib/pkgconfig/video_player.pc'
+[0.352s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib/python3.10/site-packages'
+[0.352s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/bin'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.ps1'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.dsv'
+[0.352s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.sh'
+[0.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.bash'
+[0.353s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.zsh'
+[0.354s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/video_player/share/colcon-core/packages/video_player)
+[0.354s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(video_player)
+[0.354s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player' for CMake module files
+[0.354s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player' for CMake config files
+[0.354s] Level 1:colcon.colcon_core.shell:create_environment_hook('video_player', 'cmake_prefix_path')
+[0.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.ps1'
+[0.355s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.dsv'
+[0.355s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/hook/cmake_prefix_path.sh'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/bin'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib/pkgconfig/video_player.pc'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/lib/python3.10/site-packages'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/video_player/bin'
+[0.355s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.ps1'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.dsv'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.sh'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.bash'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.zsh'
+[0.356s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/video_player/share/colcon-core/packages/video_player)
+[0.373s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(more_interfaces)
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces' for CMake module files
+[0.374s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/more_interfaces
+[0.374s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces' for CMake config files
+[0.374s] Level 1:colcon.colcon_core.shell:create_environment_hook('more_interfaces', 'cmake_prefix_path')
+[0.374s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.dsv'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.sh'
+[0.375s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib'
+[0.375s] Level 1:colcon.colcon_core.shell:create_environment_hook('more_interfaces', 'ld_library_path_lib')
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.ps1'
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.dsv'
+[0.376s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.sh'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/bin'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/pkgconfig/more_interfaces.pc'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/python3.10/site-packages'
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/bin'
+[0.376s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.ps1'
+[0.376s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.dsv'
+[0.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.sh'
+[0.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.bash'
+[0.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.zsh'
+[0.377s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/colcon-core/packages/more_interfaces)
+[0.377s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(more_interfaces)
+[0.378s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces' for CMake module files
+[0.378s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces' for CMake config files
+[0.378s] Level 1:colcon.colcon_core.shell:create_environment_hook('more_interfaces', 'cmake_prefix_path')
+[0.378s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.ps1'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.dsv'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/cmake_prefix_path.sh'
+[0.379s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib'
+[0.379s] Level 1:colcon.colcon_core.shell:create_environment_hook('more_interfaces', 'ld_library_path_lib')
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.ps1'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.dsv'
+[0.379s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/hook/ld_library_path_lib.sh'
+[0.380s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/bin'
+[0.380s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/pkgconfig/more_interfaces.pc'
+[0.380s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/python3.10/site-packages'
+[0.380s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/bin'
+[0.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.ps1'
+[0.380s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.dsv'
+[0.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.sh'
+[0.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.bash'
+[0.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.zsh'
+[0.381s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/colcon-core/packages/more_interfaces)
+[0.381s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/armor_detector' with build type 'ament_cmake'
+[0.381s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dududu/Desktop/project_simple/ws/src/armor_detector'
+[0.381s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.381s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.384s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/armor_solver' with build type 'ament_cmake'
+[0.384s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dududu/Desktop/project_simple/ws/src/armor_solver'
+[0.384s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.384s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.386s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/dududu/Desktop/project_simple/ws/src/plotter' with build type 'ament_cmake'
+[0.386s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/dududu/Desktop/project_simple/ws/src/plotter'
+[0.386s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.386s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_detector -- -j32 -l32
+[0.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_solver -- -j32 -l32
+[0.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/plotter': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/plotter -- -j32 -l32
+[0.413s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_detector -- -j32 -l32
+[0.413s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_detector
+[0.415s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/plotter' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/plotter -- -j32 -l32
+[0.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/plotter': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/plotter
+[0.417s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armor_detector)
+[0.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_detector
+[0.417s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector' for CMake module files
+[0.418s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector' for CMake config files
+[0.419s] Level 1:colcon.colcon_core.shell:create_environment_hook('armor_detector', 'cmake_prefix_path')
+[0.419s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.ps1'
+[0.419s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.dsv'
+[0.419s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.sh'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/bin'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib/pkgconfig/armor_detector.pc'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib/python3.10/site-packages'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/bin'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.ps1'
+[0.420s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.dsv'
+[0.421s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.sh'
+[0.421s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.bash'
+[0.421s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.zsh'
+[0.421s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/colcon-core/packages/armor_detector)
+[0.421s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armor_detector)
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector' for CMake module files
+[0.422s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector' for CMake config files
+[0.422s] Level 1:colcon.colcon_core.shell:create_environment_hook('armor_detector', 'cmake_prefix_path')
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.ps1'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.dsv'
+[0.422s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/hook/cmake_prefix_path.sh'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/bin'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib/pkgconfig/armor_detector.pc'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/lib/python3.10/site-packages'
+[0.423s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_detector/bin'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.ps1'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.dsv'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.sh'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.bash'
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/armor_detector/package.zsh'
+[0.424s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/armor_detector/share/colcon-core/packages/armor_detector)
+[0.426s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(plotter)
+[0.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/plotter' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/plotter
+[0.426s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter' for CMake module files
+[0.427s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter' for CMake config files
+[0.427s] Level 1:colcon.colcon_core.shell:create_environment_hook('plotter', 'cmake_prefix_path')
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.ps1'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.dsv'
+[0.427s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.sh'
+[0.428s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib'
+[0.428s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/bin'
+[0.428s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib/pkgconfig/plotter.pc'
+[0.428s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib/python3.10/site-packages'
+[0.428s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/bin'
+[0.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.ps1'
+[0.429s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.dsv'
+[0.429s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.sh'
+[0.429s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.bash'
+[0.429s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.zsh'
+[0.429s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/plotter/share/colcon-core/packages/plotter)
+[0.430s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(plotter)
+[0.430s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter' for CMake module files
+[0.430s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter' for CMake config files
+[0.430s] Level 1:colcon.colcon_core.shell:create_environment_hook('plotter', 'cmake_prefix_path')
+[0.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.ps1'
+[0.430s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.dsv'
+[0.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/hook/cmake_prefix_path.sh'
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib'
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/bin'
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib/pkgconfig/plotter.pc'
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/lib/python3.10/site-packages'
+[0.431s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/plotter/bin'
+[0.431s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.ps1'
+[0.432s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.dsv'
+[0.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.sh'
+[0.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.bash'
+[0.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/plotter/share/plotter/package.zsh'
+[0.432s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/plotter/share/colcon-core/packages/plotter)
+[0.434s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_solver -- -j32 -l32
+[0.434s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_solver
+[0.437s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armor_solver)
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver' for CMake module files
+[0.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_solver' returned '0': CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/home/dududu/Desktop/project_simple/ws/install/video_player:/home/dududu/Desktop/project_simple/ws/install/plotter:/home/dududu/Desktop/project_simple/ws/install/armor_solver:/home/dududu/Desktop/project_simple/ws/install/armor_detector:/home/dududu/Desktop/project_simple/ws/install/la:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/armor_solver
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver' for CMake config files
+[0.437s] Level 1:colcon.colcon_core.shell:create_environment_hook('armor_solver', 'cmake_prefix_path')
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.ps1'
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.dsv'
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.sh'
+[0.438s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib'
+[0.438s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/bin'
+[0.438s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/pkgconfig/armor_solver.pc'
+[0.438s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/python3.10/site-packages'
+[0.439s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/bin'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.ps1'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.dsv'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.sh'
+[0.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.bash'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.zsh'
+[0.440s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/colcon-core/packages/armor_solver)
+[0.440s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(armor_solver)
+[0.440s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver' for CMake module files
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver' for CMake config files
+[0.441s] Level 1:colcon.colcon_core.shell:create_environment_hook('armor_solver', 'cmake_prefix_path')
+[0.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.ps1'
+[0.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.dsv'
+[0.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/hook/cmake_prefix_path.sh'
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib'
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/bin'
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/pkgconfig/armor_solver.pc'
+[0.442s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/lib/python3.10/site-packages'
+[0.442s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/armor_solver/bin'
+[0.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.ps1'
+[0.442s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.dsv'
+[0.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.sh'
+[0.442s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.bash'
+[0.443s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/armor_solver/package.zsh'
+[0.443s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/armor_solver/share/colcon-core/packages/armor_solver)
+[0.472s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/dududu/Desktop/project_simple/ws/src/la': PYTHONPATH=/home/dududu/Desktop/project_simple/ws/build/la/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/la build --build-base /home/dududu/Desktop/project_simple/ws/build/la/build install --record /home/dududu/Desktop/project_simple/ws/build/la/install.log --single-version-externally-managed install_data
+[0.609s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la' for CMake module files
+[0.610s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/dududu/Desktop/project_simple/ws/src/la' returned '0': PYTHONPATH=/home/dududu/Desktop/project_simple/ws/build/la/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/la build --build-base /home/dududu/Desktop/project_simple/ws/build/la/build install --record /home/dududu/Desktop/project_simple/ws/build/la/install.log --single-version-externally-managed install_data
+[0.610s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la' for CMake config files
+[0.610s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la/lib'
+[0.610s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la/bin'
+[0.610s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la/lib/pkgconfig/la.pc'
+[0.611s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la/lib/python3.10/site-packages'
+[0.611s] Level 1:colcon.colcon_core.shell:create_environment_hook('la', 'pythonpath')
+[0.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/pythonpath.ps1'
+[0.611s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/pythonpath.dsv'
+[0.611s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/dududu/Desktop/project_simple/ws/install/la/share/la/hook/pythonpath.sh'
+[0.611s] Level 1:colcon.colcon_core.environment:checking '/home/dududu/Desktop/project_simple/ws/install/la/bin'
+[0.611s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(la)
+[0.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/la/share/la/package.ps1'
+[0.612s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/dududu/Desktop/project_simple/ws/install/la/share/la/package.dsv'
+[0.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/la/share/la/package.sh'
+[0.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/la/share/la/package.bash'
+[0.613s] INFO:colcon.colcon_core.shell:Creating package script '/home/dududu/Desktop/project_simple/ws/install/la/share/la/package.zsh'
+[0.613s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/dududu/Desktop/project_simple/ws/install/la/share/colcon-core/packages/la)
+[0.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.613s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.617s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.617s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.617s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.622s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.622s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dududu/Desktop/project_simple/ws/install/local_setup.ps1'
+[0.623s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dududu/Desktop/project_simple/ws/install/_local_setup_util_ps1.py'
+[0.624s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dududu/Desktop/project_simple/ws/install/setup.ps1'
+[0.624s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dududu/Desktop/project_simple/ws/install/local_setup.sh'
+[0.624s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/dududu/Desktop/project_simple/ws/install/_local_setup_util_sh.py'
+[0.625s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dududu/Desktop/project_simple/ws/install/setup.sh'
+[0.625s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dududu/Desktop/project_simple/ws/install/local_setup.bash'
+[0.625s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dududu/Desktop/project_simple/ws/install/setup.bash'
+[0.626s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/dududu/Desktop/project_simple/ws/install/local_setup.zsh'
+[0.626s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/dududu/Desktop/project_simple/ws/install/setup.zsh'

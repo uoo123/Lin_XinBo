@@ -1,0 +1,4 @@
+uint8 armor_id
+geometry_msgs/Vector3 tvec 
+geometry_msgs/Vector3 rvec 
+geometry_msgs/Point[] corners 
