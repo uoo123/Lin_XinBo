@@ -47,10 +47,10 @@ int main(int argc, char **argv) {
     tree.rootBlackboard()->set("pos1",pos1);
     tree.rootBlackboard()->set("pos2",pos2);
 
-    std::string model_xml = BT::writeTreeNodesModelXML(factory);
-    std::ofstream model_file("nodes_model.xml");
-    model_file << model_xml;
-    model_file.close();
+    // std::string model_xml = BT::writeTreeNodesModelXML(factory);
+    // std::ofstream model_file("nodes_model.xml");
+    // model_file << model_xml;
+    // model_file.close();
 
     BT::PublisherZMQ publisher_zmq(tree,5555);
 

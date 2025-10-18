@@ -1,4 +1,0 @@
-Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient -- -j32 -l32
-Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient -- -j32 -l32
-Invoking command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient
-Invoked command in '/home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/xsjhh/RM/training26/Navigation/workplace/build/navigationClient

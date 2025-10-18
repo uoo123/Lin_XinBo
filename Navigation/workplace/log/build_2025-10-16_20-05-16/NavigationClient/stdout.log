@@ -1,5 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target Treemain[0m
-[ 33%] Built target Navigation
-[ 50%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/Treemain.cpp.o[0m
-[ 66%] [32mBuilding CXX object CMakeFiles/Treemain.dir/src/TreesNode.cpp.o[0m
-[ 83%] [32m[1mLinking CXX executable Treemain[0m
