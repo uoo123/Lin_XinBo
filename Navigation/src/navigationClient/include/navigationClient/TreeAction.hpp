@@ -25,7 +25,9 @@ public:
     std::thread thr;
     rclcpp::Node::SharedPtr Node;
     std::shared_ptr<NavigationClient> NavClient;
-    rclcpp::executors::MultiThreadedExecutor::SharedPtr executor;
+    
+    rclcpp::executors::SingleThreadedExecutor::SharedPtr executor_;
+    std::thread spin_thread_;
 };
 
 
@@ -44,6 +46,7 @@ public:
     BT::NodeStatus onRunning() override;
 
     void onHalted() override;
+
 
 private:
     rclcpp::Time start_time_;

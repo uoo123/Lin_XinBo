@@ -14,25 +14,25 @@ find_package(geometry_msgs REQUIRED)
 find_package(behaviortree_cpp_v3 REQUIRED)
 find_package(PkgConfig REQUIRED)
 
-add_executable(Navigation src/NavigationClientmain.cpp src/NavigationClient.cpp)
+# add_executable(Navigation src/NavigationClientmain.cpp src/NavigationClient.cpp)
 add_executable(Treemain src/Treemain.cpp src/NavigationClient.cpp src/TreesNode.cpp)
 
 target_include_directories(Treemain PUBLIC   
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include>)
 
-target_include_directories(Navigation PUBLIC   
-  $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-  $<INSTALL_INTERFACE:include>)
+# target_include_directories(Navigation PUBLIC   
+#   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
+#   $<INSTALL_INTERFACE:include>)
 
 
-ament_target_dependencies(Navigation
-  rclcpp
-  rclcpp_action
-  nav2_msgs
-  geometry_msgs
-  behaviortree_cpp_v3
-)
+# ament_target_dependencies(Navigation
+#   rclcpp
+#   rclcpp_action
+#   nav2_msgs
+#   geometry_msgs
+#   behaviortree_cpp_v3
+# )
 ament_target_dependencies(Treemain
   rclcpp
   rclcpp_action
@@ -42,11 +42,14 @@ ament_target_dependencies(Treemain
 )
 
 install(
-  TARGETS  Treemain Navigation
+  TARGETS  Treemain
   DESTINATION lib/${PROJECT_NAME}
 )
 install(DIRECTORY BehaviorTrees/
   DESTINATION share/${PROJECT_NAME}/BehaviorTrees)
+install(DIRECTORY launch
+  DESTINATION share/${PROJECT_NAME}
+)
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)

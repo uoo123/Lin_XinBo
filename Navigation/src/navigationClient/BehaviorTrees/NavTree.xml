@@ -4,13 +4,13 @@
     <BehaviorTree ID="MainTree">
         <Repeat num_cycles="-1">
             <Sequence name="navigation_cycle">
-            <RetryNode num_attempts="992628935">
+            <RetryNode num_attempts="1000">
              <Action ID="NavigateToPose" name="go_to_pos1" success="" target_pose="{pos1}"/>
             </RetryNode>
 
             <Action ID="WaitForSeconds" name="wait_at_pos1" seconds="5.0"/>
             
-            <RetryNode num_attempts="992628935">
+            <RetryNode num_attempts="1000">
                  <Action ID="NavigateToPose" name="go_to_pos2" success="" target_pose="{pos2}"/>
             </RetryNode>
 

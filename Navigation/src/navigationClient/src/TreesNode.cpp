@@ -1,14 +1,17 @@
 #include "navigationClient/TreeAction.hpp"
 #include "behaviortree_cpp_v3/bt_factory.h"
+
 #include "rclcpp/rclcpp.hpp"
 #include <chrono>
 #include <thread>
 #include <atomic>
 #include <memory>
 
-NavigateToPose::NavigateToPose(const std::string& name, const BT::NodeConfiguration& config) : BT::StatefulActionNode(name, config) {
-    Node = rclcpp::Node::make_shared("navigate_to_pose");
-    NavClient = std::make_shared<NavigationClient>("NavClient");
+NavigateToPose::NavigateToPose(const std::string& name, const BT::NodeConfiguration& confi) : BT::StatefulActionNode(name, confi) {
+    Node = config().blackboard->get<rclcpp::Node::SharedPtr>("RosNode");
+    if (!Node)
+      throw std::runtime_error("NavigateToPose: missing [node] in blackboard!");
+    NavClient = std::make_shared<NavigationClient>(Node);
 }
 
 BT::NodeStatus NavigateToPose::onStart() {
@@ -20,16 +23,16 @@ BT::NodeStatus NavigateToPose::onStart() {
     }
     RCLCPP_INFO(Node->get_logger(),"准备发送target信息");
     NavClient->SentGoal(target_pose);
-    for(int i=1;i<=50000;i++)
-        rclcpp::spin_some(NavClient);
-    if(NavClient->succ_sent == 0) return BT::NodeStatus::FAILURE;
+    rclcpp::sleep_for(std::chrono::milliseconds(100));
+    while(!NavClient->succ_sent) {
+        NavClient->SentGoal(target_pose);
+        rclcpp::sleep_for(std::chrono::milliseconds(100));
+    }
     return BT::NodeStatus::RUNNING;
 }
 
 BT::NodeStatus NavigateToPose::onRunning() {
-    for(int i=1;i<=1000;i++)
-        rclcpp::spin_some(NavClient);
-
+    if(!NavClient->succ_sent) return BT::NodeStatus::FAILURE;
     switch (NavClient->success_finish) {
         case -1:
             RCLCPP_ERROR(Node->get_logger(),"导航未能结束");
