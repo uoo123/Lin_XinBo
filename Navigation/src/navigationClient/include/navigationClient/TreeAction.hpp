@@ -25,9 +25,6 @@ public:
     std::thread thr;
     rclcpp::Node::SharedPtr Node;
     std::shared_ptr<NavigationClient> NavClient;
-    
-    rclcpp::executors::SingleThreadedExecutor::SharedPtr executor_;
-    std::thread spin_thread_;
 };
 
 

@@ -21,10 +21,9 @@ public:
     }
 
     void WaitServer();
-
     void SentGoal(geometry_msgs::msg::PoseStamped & pose);
+
     int success_finish;
-    
     bool succ_sent;
     NavigationResponseCallback ResponseCallbackFunction;
     NavigationFeedbackCallback FeedbackFunction;
@@ -35,13 +34,9 @@ private:
     rclcpp_action::Client<NavagationToPos>::SharedPtr Client_ptr;
     std::shared_ptr<GoalHandleNavigateToPose> GoalHandle;
     
-
     void Feedback_Callback(GoalHandleNavigateToPose::SharedPtr,std::shared_ptr<const NavagationToPos::Feedback> feedback);
     void Goal_Response_Callback(GoalHandleNavigateToPose::SharedPtr future);
     void Result_Callback(const GoalHandleNavigateToPose::WrappedResult & Result);
-    
-    
-
 };
 
 
