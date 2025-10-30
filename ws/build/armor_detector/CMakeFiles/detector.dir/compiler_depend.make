@@ -311,6 +311,7 @@ CMakeFiles/detector.dir/src/detector.cpp.o: /home/dududu/Desktop/project_simple/
   /usr/lib/gcc/x86_64-linux-gnu/11/include/mm_malloc.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/mmintrin.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/stdarg.h \
+  /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h \
   /usr/lib/gcc/x86_64-linux-gnu/11/include/syslimits.h \
@@ -419,7 +420,11 @@ CMakeFiles/detector.dir/src/detector.cpp.o: /home/dududu/Desktop/project_simple/
   /usr/local/include/opencv4/opencv2/video.hpp \
   /usr/local/include/opencv4/opencv2/video/background_segm.hpp \
   /usr/local/include/opencv4/opencv2/video/tracking.hpp \
-  /usr/local/include/opencv4/opencv2/videoio.hpp
+  /usr/local/include/opencv4/opencv2/videoio.hpp \
+  /usr/local/onnxruntime/include/include/onnxruntime_c_api.h \
+  /usr/local/onnxruntime/include/include/onnxruntime_cxx_api.h \
+  /usr/local/onnxruntime/include/include/onnxruntime_cxx_inline.h \
+  /usr/local/onnxruntime/include/include/onnxruntime_float16.h
 
 CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/src/armor_detector/src/sub.cpp \
   /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/armors.hpp \
@@ -1295,8 +1300,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /usr/local/include/opencv4/opencv2/core/core.hpp:
 
-/usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h:
-
 /usr/lib/gcc/x86_64-linux-gnu/11/include/stdalign.h:
 
 /usr/include/x86_64-linux-gnu/c++/11/bits/cxxabi_tweaks.h:
@@ -1479,6 +1482,16 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /opt/ros/humble/include/rcutils/rcutils/time.h:
 
+/opt/ros/humble/include/rcutils/rcutils/types.h:
+
+/opt/ros/humble/include/rcutils/rcutils/shared_library.h:
+
+/opt/ros/humble/include/rcutils/rcutils/macros.h:
+
+/opt/ros/humble/include/rcutils/rcutils/logging_macros.h:
+
+/opt/ros/humble/include/rcutils/rcutils/logging.h:
+
 /usr/local/include/opencv4/opencv2/core/neon_utils.hpp:
 
 /usr/local/include/opencv4/opencv2/core/cvstd.inl.hpp:
@@ -1493,11 +1506,15 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /opt/ros/humble/include/rclcpp/rclcpp/detail/rmw_implementation_specific_payload.hpp:
 
+/usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h:
+
+/opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/subscription_wait_set_mask.hpp:
+
 /usr/lib/gcc/x86_64-linux-gnu/11/include/stdarg.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/11/include/mm_malloc.h:
-
-/usr/local/include/opencv4/opencv2/core/operations.hpp:
 
 /opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:
 
@@ -1672,8 +1689,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_timers_interface_traits.hpp:
 
 /usr/include/stdlib.h:
-
-/opt/ros/humble/include/rcutils/rcutils/macros.h:
 
 /usr/include/x86_64-linux-gnu/bits/fp-fast.h:
 
@@ -1850,10 +1865,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /usr/include/c++/11/cmath:
 
 /usr/include/c++/11/bits/shared_ptr_base.h:
-
-/opt/ros/humble/include/rcutils/rcutils/types.h:
-
-/opt/ros/humble/include/rcutils/rcutils/shared_library.h:
 
 /usr/include/assert.h:
 
@@ -2121,6 +2132,8 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /usr/include/c++/11/bits/stl_raw_storage_iter.h:
 
+/usr/local/onnxruntime/include/include/onnxruntime_c_api.h:
+
 /usr/include/c++/11/iosfwd:
 
 /usr/include/c++/11/ios:
@@ -2140,8 +2153,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
 /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__traits.hpp:
-
-/usr/include/c++/11/bits/hash_bytes.h:
 
 /usr/include/c++/11/bits/shared_ptr.h:
 
@@ -2287,6 +2298,8 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /usr/include/c++/11/bits/deque.tcc:
 
+/usr/local/onnxruntime/include/include/onnxruntime_cxx_api.h:
+
 /usr/include/c++/11/cfloat:
 
 /opt/ros/humble/include/rcl_yaml_param_parser/rcl_yaml_param_parser/parser.h:
@@ -2411,6 +2424,8 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /usr/include/c++/11/streambuf:
 
+/usr/local/include/opencv4/opencv2/core/operations.hpp:
+
 /usr/local/include/opencv4/opencv2/core/optim.hpp:
 
 /usr/include/c++/11/ostream:
@@ -2521,6 +2536,8 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /usr/local/include/opencv4/opencv2/ml.hpp:
 
+/usr/local/onnxruntime/include/include/onnxruntime_float16.h:
+
 /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__struct.hpp:
 
 /usr/local/include/opencv4/opencv2/objdetect/aruco_board.hpp:
@@ -2572,6 +2589,10 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /usr/local/include/opencv4/opencv2/flann/linear_index.h:
 
 /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__type_support.hpp:
+
+/usr/include/c++/11/bits/hash_bytes.h:
+
+/usr/local/onnxruntime/include/include/onnxruntime_cxx_inline.h:
 
 /home/dududu/Desktop/project_simple/ws/src/armor_detector/src/sub.cpp:
 
@@ -2865,6 +2886,10 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /opt/ros/humble/include/rclcpp/rclcpp/detail/subscription_callback_type_helper.hpp:
 
+/opt/ros/humble/include/rcutils/rcutils/qsort.h:
+
+/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:
+
 /opt/ros/humble/include/rclcpp/rclcpp/event.hpp:
 
 /opt/ros/humble/include/rclcpp/rclcpp/exceptions.hpp:
@@ -2876,10 +2901,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /usr/local/include/opencv4/opencv2/core/check.hpp:
 
 /opt/ros/humble/include/rclcpp/rclcpp/experimental/ros_message_intra_process_buffer.hpp:
-
-/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:
-
-/opt/ros/humble/include/rcutils/rcutils/qsort.h:
 
 /opt/ros/humble/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:
 
@@ -2955,10 +2976,6 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 
 /opt/ros/humble/include/rclcpp/rclcpp/subscription_options.hpp:
 
-/opt/ros/humble/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h:
-
-/opt/ros/humble/include/rclcpp/rclcpp/subscription_wait_set_mask.hpp:
-
 /opt/ros/humble/include/rclcpp/rclcpp/type_support_decl.hpp:
 
 /opt/ros/humble/include/rclcpp/rclcpp/visibility_control.hpp:
@@ -3012,7 +3029,3 @@ CMakeFiles/detector.dir/src/sub.cpp.o: /home/dududu/Desktop/project_simple/ws/sr
 /usr/include/x86_64-linux-gnu/bits/types/sigevent_t.h:
 
 /opt/ros/humble/include/rcutils/rcutils/allocator.h:
-
-/opt/ros/humble/include/rcutils/rcutils/logging.h:
-
-/opt/ros/humble/include/rcutils/rcutils/logging_macros.h:

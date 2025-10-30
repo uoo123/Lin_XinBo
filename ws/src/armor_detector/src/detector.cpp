@@ -1,5 +1,5 @@
 #include "armor_detector/detector.hpp"
-
+#include <onnxruntime_cxx_api.h>
 #include <fmt/format.h>
 
 #include "armor_detector/img_tools.hpp"
@@ -115,9 +115,36 @@ cv::Mat Detector::get_pattern(const cv::Mat & bgr_img, const Armor & armor)
   return bgr_img(roi);
 }
 
+
+void softmax(float* data, size_t size) {
+    if (size == 0) return;
+    float max_val = data[0];
+    for (size_t i = 1; i < size; ++i) {
+        if (data[i] > max_val) {
+            max_val = data[i];
+        }
+    }
+    float sum = 0.0f;
+    for (size_t i = 0; i < size; ++i) {
+        data[i] = std::exp(data[i] - max_val);
+        sum += data[i];
+    }
+    if (sum > 0.0f) {
+        for (size_t i = 0; i < size; ++i) {
+            data[i] /= sum;
+        }
+    }
+}
+
+
 void Detector::classify(Armor & armor)
 {
-  cv::dnn::Net net = cv::dnn::readNetFromONNX("/home/dududu/Desktop/project_simple/ws/src/armor_detector/tiny_resnet.onnx");
+  Ort::Env env(ORT_LOGGING_LEVEL_WARNING, "ArmorDetector");
+  Ort::SessionOptions session_options;
+  session_options.SetGraphOptimizationLevel(ORT_ENABLE_EXTENDED);
+  const char* model_path = "/home/dududu/Desktop/project_simple/ws/src/armor_detector/tiny_resnet.onnx";
+  std::unique_ptr<Ort::Session> net = std::make_unique<Ort::Session>(env, model_path, session_options);
+  // cv::dnn::Net net = cv::dnn::readNetFromONNX("/home/dududu/Desktop/project_simple/ws/src/armor_detector/tiny_resnet.onnx");
   cv::Mat gray;
   cv::cvtColor(armor.pattern, gray, cv::COLOR_BGR2GRAY);
 
@@ -130,25 +157,58 @@ void Detector::classify(Armor & armor)
   auto roi = cv::Rect(0, 0, w, h);
   cv::resize(gray, input(roi), {w, h});
 
-  auto blob = cv::dnn::blobFromImage(input, 1.0 / 255.0, cv::Size(), cv::Scalar());
+  // auto blob = cv::dnn::blobFromImage(input, 1.0 / 255.0, cv::Size(), cv::Scalar());
 
-  net.setInput(blob);
-  cv::Mat outputs = net.forward();
+  // net.setInput(blob);
+  // cv::Mat outputs = net.forward();
+  std::vector<float> input_tensor_values(32 * 32);
+  for (int i = 0; i < 32; ++i) {
+      for (int j = 0; j < 32; ++j) {
+          input_tensor_values[i * 32 + j] = input.at<uint8_t>(i, j) / 255.0f;
+      }
+  }
 
+  std::vector<int64_t> input_shape = {1, 1, 32, 32};
+  Ort::MemoryInfo memory_info = Ort::MemoryInfo::CreateCpu(OrtArenaAllocator, OrtMemTypeDefault);
+  Ort::Value input_tensor = Ort::Value::CreateTensor<float>(
+      memory_info, 
+      input_tensor_values.data(), 
+      input_tensor_values.size(), 
+      input_shape.data(), 
+      input_shape.size()
+  );
+  std::vector<Ort::Value> output_tensors;
+  const char* input_names[] = {"input"};
+  const char* output_names[] = {"output"};
+  output_tensors = net->Run(Ort::RunOptions{nullptr},input_names,&input_tensor,1,output_names,1);
+  float* output_data = output_tensors[0].GetTensorMutableData<float>();
+  size_t output_size = output_tensors[0].GetTensorTypeAndShapeInfo().GetElementCount();
   // softmax
-  float max = *std::max_element(outputs.begin<float>(), outputs.end<float>());
-  cv::exp(outputs - max, outputs);
-  float sum = cv::sum(outputs)[0];
-  outputs /= sum;
+  // float max = *std::max_element(outputs.begin<float>(), outputs.end<float>());
+  // cv::exp(outputs - max, outputs);
+  // float sum = cv::sum(outputs)[0];
+  // outputs /= sum;
+  softmax(output_data, output_size);
 
-  double confidence;
-  cv::Point label_point;
-  cv::minMaxLoc(outputs.reshape(1, 1), nullptr, &confidence, nullptr, &label_point);
-  int label_id = label_point.x;
+  // double confidence;
+  // cv::Point label_point;
+  // cv::minMaxLoc(outputs.reshape(1, 1), nullptr, &confidence, nullptr, &label_point);
+  // int label_id = label_point.x;
+  double confidence = 0.0;
+  int label_id = -1;
+  
+  for (size_t i = 0; i < output_size; ++i) {
+      if (output_data[i] > confidence) {
+          confidence = output_data[i];
+          label_id = static_cast<int>(i);
+      }
+  }
 
   armor.confidence = confidence;
   if (confidence > 0.5 && confidence < 0.7) std::cout << confidence << std::endl;
   armor.name = static_cast<ArmorName>(label_id);
 }
+
+
 
 }  // namespace auto_aim

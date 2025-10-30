@@ -312,6 +312,7 @@ CMakeFiles/detector.dir/src/detector.cpp.o
  /usr/lib/gcc/x86_64-linux-gnu/11/include/mm_malloc.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/mmintrin.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/stdarg.h
+ /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/stddef.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/stdint.h
  /usr/lib/gcc/x86_64-linux-gnu/11/include/syslimits.h
@@ -421,6 +422,10 @@ CMakeFiles/detector.dir/src/detector.cpp.o
  /usr/local/include/opencv4/opencv2/video/background_segm.hpp
  /usr/local/include/opencv4/opencv2/video/tracking.hpp
  /usr/local/include/opencv4/opencv2/videoio.hpp
+ /usr/local/onnxruntime/include/include/onnxruntime_c_api.h
+ /usr/local/onnxruntime/include/include/onnxruntime_cxx_api.h
+ /usr/local/onnxruntime/include/include/onnxruntime_cxx_inline.h
+ /usr/local/onnxruntime/include/include/onnxruntime_float16.h
 
 CMakeFiles/detector.dir/src/sub.cpp.o
  /home/dududu/Desktop/project_simple/ws/src/armor_detector/src/sub.cpp

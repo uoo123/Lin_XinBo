@@ -1,4 +1,4 @@
 import sys
 if sys.prefix == '/usr':
     sys.real_prefix = sys.prefix
-    sys.prefix = sys.exec_prefix = '/home/dududu/Desktop/project/ws/src/install/la'
+    sys.prefix = sys.exec_prefix = '/home/dududu/Desktop/project_simple/ws/src/install/la'

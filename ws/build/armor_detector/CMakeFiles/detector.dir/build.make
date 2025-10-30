@@ -125,6 +125,7 @@ detector: /usr/local/lib/libopencv_photo.so.4.9.0
 detector: /usr/local/lib/libopencv_stitching.so.4.9.0
 detector: /usr/local/lib/libopencv_video.so.4.9.0
 detector: /usr/local/lib/libopencv_videoio.so.4.9.0
+detector: /usr/local/onnxruntime/lib/libonnxruntime.so
 detector: /opt/ros/humble/lib/liblibstatistics_collector.so
 detector: /opt/ros/humble/lib/librcl.so
 detector: /opt/ros/humble/lib/librmw_implementation.so

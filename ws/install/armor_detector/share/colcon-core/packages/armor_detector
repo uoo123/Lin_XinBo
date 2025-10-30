@@ -1,1 +1,1 @@
-cv_bridge:fmt:more_interfaces:nlohmann_json:opencv4:rclcpp:sensor_msgs
+cv_bridge:fmt:more_interfaces:nlohmann_json:onnxruntime:opencv4:rclcpp:sensor_msgs

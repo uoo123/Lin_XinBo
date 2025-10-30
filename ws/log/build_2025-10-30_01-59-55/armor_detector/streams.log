@@ -1,0 +1,20 @@
+[0.006s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector': AMENT_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 PYTHONPATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/armor_detector -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/armor_detector
+[0.018s] [31mCMake Error at CMakeLists.txt:4 (find_package):
+[0.018s]   By not providing "FindONNXRuntime.cmake" in CMAKE_MODULE_PATH this project
+[0.018s]   has asked CMake to find a package configuration file provided by
+[0.018s]   "ONNXRuntime", but CMake did not find one.
+[0.018s] 
+[0.018s]   Could not find a package configuration file provided by "ONNXRuntime" with
+[0.018s]   any of the following names:
+[0.018s] 
+[0.018s]     ONNXRuntimeConfig.cmake
+[0.018s]     onnxruntime-config.cmake
+[0.019s] 
+[0.019s]   Add the installation prefix of "ONNXRuntime" to CMAKE_PREFIX_PATH or set
+[0.019s]   "ONNXRuntime_DIR" to a directory containing one of the above files.  If
+[0.019s]   "ONNXRuntime" provides a separate development package or SDK, be sure it
+[0.019s]   has been installed.
+[0.019s] 
+[0.019s] [0m
+[0.019s] -- Configuring incomplete, errors occurred!
+[0.019s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector' returned '1': AMENT_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 PYTHONPATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/armor_detector -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/armor_detector

@@ -1,0 +1,19 @@
+[100%] Built target pub
+-- Install configuration: ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/lib/video_player/pub
+-- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/video_player/lib/video_player/pub" to ""
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/package_run_dependencies/video_player
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/parent_prefix_path/video_player
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/ament_prefix_path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/ament_prefix_path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/path.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/environment/path.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.bash
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.sh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.zsh
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/local_setup.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.dsv
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/ament_index/resource_index/packages/video_player
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/cmake/video_playerConfig.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/cmake/video_playerConfig-version.cmake
+-- Installing: /home/dududu/Desktop/project_simple/ws/install/video_player/share/video_player/package.xml

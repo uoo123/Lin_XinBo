@@ -58,7 +58,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
      NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/armor_detector/detector")
     file(RPATH_CHANGE
          FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/armor_detector/detector"
-         OLD_RPATH "/opt/ros/humble/lib:/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/usr/local/lib:"
+         OLD_RPATH "/opt/ros/humble/lib:/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/usr/local/lib:/usr/local/onnxruntime/lib:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
       execute_process(COMMAND "/usr/bin/strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/lib/armor_detector/detector")

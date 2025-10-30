@@ -1,0 +1,3 @@
+Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/video_player -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/video_player
+Invoked command in '/home/dududu/Desktop/project_simple/ws/build/video_player' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/video_player -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/video_player
+Invoking command in '/home/dududu/Desktop/project_simple/ws/build/video_player': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/video_player -- -j32 -l32

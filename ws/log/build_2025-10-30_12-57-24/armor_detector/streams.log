@@ -1,0 +1,19 @@
+[0.007s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector': AMENT_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 PYTHONPATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_detector -- -j32 -l32
+[0.027s] [ 66%] [32mBuilding CXX object CMakeFiles/detector.dir/src/detector.cpp.o[0m
+[0.027s] [ 66%] [32mBuilding CXX object CMakeFiles/detector.dir/src/sub.cpp.o[0m
+[0.168s] In file included from [01m[K/home/dududu/Desktop/project_simple/ws/src/armor_detector/src/detector.cpp:1[m[K:
+[0.168s] [01m[K/home/dududu/Desktop/project_simple/ws/src/armor_detector/include/armor_detector/detector.hpp:6:10:[m[K [01;31m[Kfatal error: [m[Konnxruntime_cxx_api.h: 没有那个文件或目录
+[0.168s]     6 | #include [01;31m[K<onnxruntime_cxx_api.h>[m[K
+[0.168s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.168s] compilation terminated.
+[0.170s] In file included from [01m[K/home/dududu/Desktop/project_simple/ws/src/armor_detector/src/sub.cpp:7[m[K:
+[0.170s] [01m[K/home/dududu/Desktop/project_simple/ws/src/armor_detector/include/armor_detector/detector.hpp:6:10:[m[K [01;31m[Kfatal error: [m[Konnxruntime_cxx_api.h: 没有那个文件或目录
+[0.170s]     6 | #include [01;31m[K<onnxruntime_cxx_api.h>[m[K
+[0.170s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.170s] compilation terminated.
+[0.170s] gmake[2]: *** [CMakeFiles/detector.dir/build.make:90：CMakeFiles/detector.dir/src/detector.cpp.o] 错误 1
+[0.171s] gmake[2]: *** 正在等待未完成的任务....
+[0.172s] gmake[2]: *** [CMakeFiles/detector.dir/build.make:76：CMakeFiles/detector.dir/src/sub.cpp.o] 错误 1
+[0.172s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/detector.dir/all] 错误 2
+[0.172s] gmake: *** [Makefile:146：all] 错误 2
+[0.173s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/armor_detector' returned '2': AMENT_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.4/lib64 PYTHONPATH=/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/armor_detector -- -j32 -l32

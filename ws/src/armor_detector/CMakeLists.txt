@@ -10,16 +10,23 @@ find_package(fmt REQUIRED)
 find_package(more_interfaces REQUIRED) 
 find_package(tf2 REQUIRED)
 
+set(ONNXRUNTIME_INCLUDE_DIR "/usr/local/onnxruntime/include/include") 
+set(ONNXRUNTIME_LIBRARY "/usr/local/onnxruntime/lib/libonnxruntime.so") 
+
+
 install(DIRECTORY include/
   DESTINATION include
 )
-
-include_directories(include) 
 
 
 add_executable(detector 
   src/sub.cpp
   src/detector.cpp 
+)
+
+target_include_directories(detector PRIVATE 
+    include
+    ${ONNXRUNTIME_INCLUDE_DIR}
 )
 
 ament_target_dependencies(detector
@@ -29,9 +36,11 @@ ament_target_dependencies(detector
   more_interfaces 
   tf2
 )
+
 target_link_libraries(detector 
     ${OpenCV_LIBS} 
     fmt::fmt
+    ${ONNXRUNTIME_LIBRARY}
 )
 
 install(TARGETS detector

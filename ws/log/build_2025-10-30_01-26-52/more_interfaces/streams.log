@@ -1,0 +1,378 @@
+[0.009s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/more_interfaces -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/more_interfaces
+[0.131s] -- The C compiler identification is GNU 11.4.0
+[0.132s] -- The CXX compiler identification is GNU 11.4.0
+[0.132s] -- Detecting C compiler ABI info
+[0.132s] -- Detecting C compiler ABI info - done
+[0.133s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.133s] -- Detecting C compile features
+[0.133s] -- Detecting C compile features - done
+[0.137s] -- Detecting CXX compiler ABI info
+[0.184s] -- Detecting CXX compiler ABI info - done
+[0.190s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.190s] -- Detecting CXX compile features
+[0.190s] -- Detecting CXX compile features - done
+[0.194s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.266s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.316s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.339s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.343s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.348s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.356s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.366s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.397s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.668s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.144s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.328s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.329s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[1.329s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.329s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.329s]   the cmake_policy command to set the policy and suppress this warning.
+[1.329s] 
+[1.329s] Call Stack (most recent call first):
+[1.329s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.329s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.329s]   CMakeLists.txt:10 (rosidl_generate_interfaces)
+[1.329s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.329s] [0m
+[1.340s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.342s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.342s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[1.342s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.342s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.342s]   the cmake_policy command to set the policy and suppress this warning.
+[1.342s] 
+[1.343s] Call Stack (most recent call first):
+[1.343s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[1.343s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.343s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.343s]   CMakeLists.txt:10 (rosidl_generate_interfaces)
+[1.343s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.343s] [0m
+[1.353s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[1.353s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[1.353s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[1.354s]   the cmake_policy command to set the policy and suppress this warning.
+[1.354s] 
+[1.354s] Call Stack (most recent call first):
+[1.354s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[1.354s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.354s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.354s]   CMakeLists.txt:10 (rosidl_generate_interfaces)
+[1.354s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.354s] [0m
+[1.358s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.358s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.358s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.358s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.368s] -- Found PythonExtra: .so  
+[1.414s] -- Configuring done (1.4s)
+[1.443s] -- Generating done (0.0s)
+[1.450s] -- Build files have been written to: /home/dududu/Desktop/project_simple/ws/build/more_interfaces
+[1.459s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/dududu/Desktop/project_simple/ws/src/more_interfaces -DCMAKE_INSTALL_PREFIX=/home/dududu/Desktop/project_simple/ws/install/more_interfaces
+[1.460s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/more_interfaces -- -j32 -l32
+[1.473s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.476s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.477s] [  3%] Built target ament_cmake_python_copy_more_interfaces
+[1.595s] running egg_info
+[1.596s] creating more_interfaces.egg-info
+[1.596s] writing more_interfaces.egg-info/PKG-INFO
+[1.596s] writing dependency_links to more_interfaces.egg-info/dependency_links.txt
+[1.596s] writing top-level names to more_interfaces.egg-info/top_level.txt
+[1.596s] writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[1.597s] reading manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[1.597s] writing manifest file 'more_interfaces.egg-info/SOURCES.txt'
+[1.620s] [  3%] Built target ament_cmake_python_build_more_interfaces_egg
+[1.711s] [  3%] Built target more_interfaces__cpp
+[1.715s] [  4%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.715s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.715s] [  7%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.724s] [  9%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/target__functions.c.o[0m
+[1.724s] [ 11%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/armors__functions.c.o[0m
+[1.724s] [ 12%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/armor__functions.c.o[0m
+[1.724s] [ 14%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/point2f__functions.c.o[0m
+[1.724s] [ 15%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_c.dir/rosidl_generator_c/more_interfaces/msg/detail/point2d__functions.c.o[0m
+[1.760s] [ 17%] [32m[1mLinking C shared library libmore_interfaces__rosidl_generator_c.so[0m
+[1.779s] [ 17%] Built target more_interfaces__rosidl_generator_c
+[1.782s] [ 19%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.782s] [ 20%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.782s] [ 22%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.887s] [ 25%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/armor__type_support.cpp.o[0m
+[1.887s] [ 25%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/armors__type_support.cpp.o[0m
+[1.887s] [ 28%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/point2f__type_support.cpp.o[0m
+[1.887s] [ 28%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/target__type_support.cpp.o[0m
+[1.887s] [ 30%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/more_interfaces/msg/point2d__type_support.cpp.o[0m
+[1.920s] [ 31%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/armors__type_support.cpp.o[0m
+[1.921s] [ 33%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/armor__type_support.cpp.o[0m
+[1.921s] [ 36%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/point2f__type_support.cpp.o[0m
+[1.921s] [ 36%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/target__type_support.cpp.o[0m
+[1.921s] [ 38%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/more_interfaces/msg/detail/point2d__type_support.cpp.o[0m
+[1.948s] [ 39%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/armors__type_support.cpp.o[0m
+[1.948s] [ 41%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/armor__type_support.cpp.o[0m
+[1.949s] [ 42%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/target__type_support.cpp.o[0m
+[1.949s] [ 44%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/point2d__type_support.cpp.o[0m
+[1.949s] [ 46%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/more_interfaces/msg/detail/dds_fastrtps/point2f__type_support.cpp.o[0m
+[1.980s] [ 47%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/armor__type_support.cpp.o[0m
+[1.980s] [ 49%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/armors__type_support.cpp.o[0m
+[1.981s] [ 50%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/point2f__type_support.cpp.o[0m
+[1.981s] [ 53%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/point2d__type_support.cpp.o[0m
+[1.981s] [ 53%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/more_interfaces/msg/target__type_support.cpp.o[0m
+[2.021s] [ 55%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_c.so[0m
+[2.056s] [ 58%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/armors__type_support_c.cpp.o[0m
+[2.057s] [ 58%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/armor__type_support_c.cpp.o[0m
+[2.057s] [ 63%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/target__type_support_c.cpp.o[0m
+[2.057s] [ 63%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/point2f__type_support_c.cpp.o[0m
+[2.057s] [ 63%] [32mBuilding CXX object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/more_interfaces/msg/detail/point2d__type_support_c.cpp.o[0m
+[2.066s] [ 63%] Built target more_interfaces__rosidl_typesupport_c
+[2.075s] [ 65%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/armors__type_support.c.o[0m
+[2.077s] [ 68%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/armor__type_support.c.o[0m
+[2.077s] [ 68%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/target__type_support.c.o[0m
+[2.077s] [ 71%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/point2f__type_support.c.o[0m
+[2.077s] [ 71%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/more_interfaces/msg/detail/point2d__type_support.c.o[0m
+[2.136s] [ 73%] [32m[1mLinking C shared library libmore_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.173s] [ 73%] Built target more_interfaces__rosidl_typesupport_introspection_c
+[2.186s] [ 74%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_cpp.so[0m
+[2.219s] [ 74%] Built target more_interfaces__rosidl_typesupport_cpp
+[2.398s] [ 76%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.410s] [ 77%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.419s] [ 79%] [32m[1mLinking CXX shared library libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.468s] [ 79%] Built target more_interfaces__rosidl_typesupport_introspection_cpp
+[2.477s] [ 79%] Built target more_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.478s] [ 79%] Built target more_interfaces__rosidl_typesupport_fastrtps_c
+[2.483s] [ 79%] Built target more_interfaces
+[2.490s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.845s] [ 80%] Built target more_interfaces__py
+[2.851s] [ 82%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_armors_s.c.o[0m
+[2.852s] [ 84%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_armor_s.c.o[0m
+[2.852s] [ 85%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_target_s.c.o[0m
+[2.852s] [ 87%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_point2f_s.c.o[0m
+[2.852s] [ 88%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_generator_py.dir/rosidl_generator_py/more_interfaces/msg/_point2d_s.c.o[0m
+[2.951s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/more_interfaces/libmore_interfaces__rosidl_generator_py.so[0m
+[2.969s] [ 90%] Built target more_interfaces__rosidl_generator_py
+[2.975s] [ 93%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[2.975s] [ 93%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.976s] [ 95%] [32mBuilding C object CMakeFiles/more_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.039s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.039s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.039s] [100%] [32m[1mLinking C shared library rosidl_generator_py/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.056s] [100%] Built target more_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.056s] [100%] Built target more_interfaces__rosidl_typesupport_c__pyext
+[3.056s] [100%] Built target more_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.061s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/dududu/Desktop/project_simple/ws/build/more_interfaces -- -j32 -l32
+[3.063s] Invoking command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/more_interfaces
+[3.065s] -- Install configuration: ""
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/ament_index/resource_index/rosidl_interfaces/more_interfaces
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/armor.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__type_support.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__type_support.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__type_support.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__struct.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__struct.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__functions.h
+[3.065s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__functions.c
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__type_support.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__functions.c
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__functions.c
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__functions.c
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__functions.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__functions.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__functions.c
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__type_support.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__struct.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__struct.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__struct.h
+[3.066s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__functions.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__functions.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/target.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/point2d.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/point2f.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/armors.h
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/library_path.sh
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/library_path.dsv
+[3.067s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_c.so
+[3.068s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_c.so" to ""
+[3.068s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.068s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.068s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__rosidl_typesupport_fastrtps_c.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__rosidl_typesupport_fastrtps_c.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__rosidl_typesupport_fastrtps_c.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__rosidl_typesupport_fastrtps_c.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__rosidl_typesupport_fastrtps_c.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.068s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_c.so
+[3.068s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[3.069s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.069s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/armors.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/armor.hpp
+[3.069s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__traits.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__struct.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__traits.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__builder.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__builder.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__builder.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__traits.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__type_support.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__type_support.hpp
+[3.069s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__type_support.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__struct.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__struct.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__struct.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__builder.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__struct.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__builder.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__type_support.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__traits.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__traits.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__type_support.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/point2d.hpp
+[3.070s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/target.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/point2f.hpp
+[3.071s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.071s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.071s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__rosidl_typesupport_fastrtps_cpp.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__rosidl_typesupport_fastrtps_cpp.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__rosidl_typesupport_fastrtps_cpp.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__rosidl_typesupport_fastrtps_cpp.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/dds_fastrtps
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__rosidl_typesupport_fastrtps_cpp.hpp
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.071s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[3.072s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.072s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.072s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.072s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__rosidl_typesupport_introspection_c.h
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__rosidl_typesupport_introspection_c.h
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__type_support.c
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__rosidl_typesupport_introspection_c.h
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__type_support.c
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__rosidl_typesupport_introspection_c.h
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__type_support.c
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__type_support.c
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__rosidl_typesupport_introspection_c.h
+[3.072s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__type_support.c
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_c.so
+[3.073s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_c.so
+[3.073s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_c.so" to ""
+[3.073s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces
+[3.073s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg
+[3.073s] -- Up-to-date: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__type_support.cpp
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__rosidl_typesupport_introspection_cpp.hpp
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2f__rosidl_typesupport_introspection_cpp.hpp
+[3.073s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__type_support.cpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__type_support.cpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__rosidl_typesupport_introspection_cpp.hpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armors__type_support.cpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/target__rosidl_typesupport_introspection_cpp.hpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/point2d__rosidl_typesupport_introspection_cpp.hpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/include/more_interfaces/more_interfaces/msg/detail/armor__type_support.cpp
+[3.074s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_cpp.so
+[3.074s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_cpp.so
+[3.075s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_typesupport_cpp.so" to ""
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/pythonpath.sh
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/pythonpath.dsv
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces-0.0.0-py3.10.egg-info
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces
+[3.075s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/__init__.py
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/libmore_interfaces__rosidl_generator_py.so
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_c.c
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg
+[3.076s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armors_s.c
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2d.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/__init__.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armor_s.c
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2f.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2d_s.c
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_target_s.c
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_target.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2f_s.c
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armors.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armor.py
+[3.077s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/_more_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.098s] Listing '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/__init__.py'...
+[3.098s] Listing '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/__init__.py'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armor.py'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_armors.py'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2d.py'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_point2f.py'...
+[3.098s] Compiling '/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/msg/_target.py'...
+[3.101s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.101s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.101s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.102s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.102s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.102s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/local/lib/python3.10/dist-packages/more_interfaces/more_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.102s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_py.so
+[3.102s] -- Set non-toolchain portion of runtime path of "/home/dududu/Desktop/project_simple/ws/install/more_interfaces/lib/libmore_interfaces__rosidl_generator_py.so" to ""
+[3.102s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Armors.idl
+[3.102s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Armor.idl
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Target.idl
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Point2f.idl
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Point2d.idl
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Armors.msg
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Armor.msg
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Target.msg
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Point2f.msg
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/msg/Point2d.msg
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/ament_index/resource_index/package_run_dependencies/more_interfaces
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/ament_index/resource_index/parent_prefix_path/more_interfaces
+[3.103s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/ament_prefix_path.sh
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/ament_prefix_path.dsv
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/path.sh
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/environment/path.dsv
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/local_setup.bash
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/local_setup.sh
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/local_setup.zsh
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/local_setup.dsv
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.dsv
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/ament_index/resource_index/packages/more_interfaces
+[3.104s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cExport-noconfig.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_cppExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cExport.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[3.105s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cppExport.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_pyExport.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/export_more_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake-extras.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[3.106s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[3.107s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.107s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.107s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfacesConfig.cmake
+[3.107s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/cmake/more_interfacesConfig-version.cmake
+[3.107s] -- Installing: /home/dududu/Desktop/project_simple/ws/install/more_interfaces/share/more_interfaces/package.xml
+[3.108s] Invoked command in '/home/dududu/Desktop/project_simple/ws/build/more_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/dududu/Desktop/project_simple/ws/build/more_interfaces

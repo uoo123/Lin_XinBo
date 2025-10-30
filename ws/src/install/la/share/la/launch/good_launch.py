@@ -46,10 +46,6 @@ def generate_launch_description():
             'odom',           # 父坐标系 (frame_id)
             'base_link'       # 子坐标系 (child_frame_id)
         ],
-        # # 重要的，设置发布频率，例如 100 Hz
-        # parameters=[{'qos_overrides./tf_static.qos_profile.depth': 100,
-        #              'qos_overrides./tf_static.qos_profile.reliability': 'best_effort'
-        #             }],
         output='screen'
     )
     
@@ -58,7 +54,7 @@ def generate_launch_description():
         executable='static_transform_publisher',
         name='base_link_to_camera_publisher',
         arguments=[
-            '0.', '0', '0.',  # 假设相机安装在 x=0.1, z=0.2 的位置
+            '0.', '0', '0.',  
             '0', '0', '0',      # 旋转
             'base_link',        # 父坐标系
             'camera_optical_frame' # 子坐标系

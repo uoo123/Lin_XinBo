@@ -360,6 +360,11 @@ CMakeFiles/detector.dir/src/detector.cpp.o: \
  /usr/local/include/opencv4/opencv2/video/tracking.hpp \
  /usr/local/include/opencv4/opencv2/video/background_segm.hpp \
  /home/dududu/Desktop/project_simple/ws/src/armor_detector/include/armor_detector/armor.hpp \
- /usr/include/fmt/format.h /usr/include/fmt/core.h \
+ /usr/local/onnxruntime/include/include/onnxruntime_cxx_api.h \
+ /usr/local/onnxruntime/include/include/onnxruntime_c_api.h \
+ /usr/lib/gcc/x86_64-linux-gnu/11/include/stdbool.h \
+ /usr/local/onnxruntime/include/include/onnxruntime_float16.h \
+ /usr/local/onnxruntime/include/include/onnxruntime_cxx_inline.h \
  /usr/include/c++/11/iterator /usr/include/c++/11/bits/stream_iterator.h \
+ /usr/include/fmt/format.h /usr/include/fmt/core.h \
  /home/dududu/Desktop/project_simple/ws/src/armor_detector/include/armor_detector/img_tools.hpp
