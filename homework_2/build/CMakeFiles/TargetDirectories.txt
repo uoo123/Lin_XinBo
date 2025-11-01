@@ -1,0 +1,3 @@
+/home/wfmb/learn_FYT/project/test/homework2/build/CMakeFiles/test.dir
+/home/wfmb/learn_FYT/project/test/homework2/build/CMakeFiles/edit_cache.dir
+/home/wfmb/learn_FYT/project/test/homework2/build/CMakeFiles/rebuild_cache.dir
