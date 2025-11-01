@@ -1,0 +1,14 @@
+
+
+cmake_minimum_required(VERSION 3.10)
+project(homework2)
+
+set(CMAKE_CXX_STANDARD 11)
+
+include_directories(include)   # 头文件目录
+file(GLOB SRC src/*.cpp)       # 自动收集所有 cpp
+
+add_executable(main ${SRC})
+
+file(GLOB SRC src/*.cpp)
+
